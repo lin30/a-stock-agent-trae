@@ -1,0 +1,386 @@
+{
+  "framework_name": "科技股估值体系",
+  "description": "不同发展阶段科技股的估值方法、应用场景和边界判断",
+  "version": "1.0",
+  "updated_at": "2025-01-15",
+
+  "core_philosophy": {
+    "narrative_economics": "PE的底层逻辑是空间叙事 - 只要相信，无惧遥远（1/n和n对冲，多久到达天花板不重要）",
+    "key_insight": "预期PE几乎只与天花板高度m和折现率r有关，与多久到达天花板n关系有限",
+    "implication": "产业趋势（天花板）和风险偏好（折现率）是估值的两个核心变量"
+  },
+
+  "valuation_by_stage": {
+    "stage_0_to_1": {
+      "stage_name": "0-1阶段（突破期）",
+      "characteristics": {
+        "profitability": "无盈利或微利",
+        "growth": "超高增速或不稳定",
+        "focus": "技术验证、市场教育",
+        "risk": "极高，可能失败"
+      },
+      "primary_methods": [
+        {
+          "method": "PS（市销率）",
+          "application": "适用于有收入的成长股",
+          "formula": "市值 / 营收",
+          "benchmarks": {
+            "SaaS": "10-20x",
+            "互联网": "5-10x",
+            "硬件": "2-5x"
+          },
+          "a_share_adjustment": "A股对PS容忍度较低，通常3-8x"
+        },
+        {
+          "method": "EV/Revenue",
+          "application": "适用于高负债或现金较多的公司",
+          "formula": "(市值 + 净债务) / 营收"
+        },
+        {
+          "method": "用户价值法",
+          "application": "互联网/平台类公司",
+          "formula": "单用户价值 × 用户数",
+          "metrics": ["DAU/MAU", "ARPU", "用户时长", "留存率"]
+        },
+        {
+          "method": "市值/天花板法",
+          "application": "早期科技股估值",
+          "formula": "当前市值 / TAM（潜在市场空间）",
+          "threshold": "占比<10%可接受，>30%需谨慎"
+        }
+      ],
+      "red_flags": [
+        "无收入也无明确商业模式",
+        "PS>20x（A股）或>30x（美股）",
+        "用户增长停滞",
+        "烧钱速度过快（现金<18个月）"
+      ],
+      "case_studies": {
+        "早期AI公司": "用PS或EV/Revenue，关注营收增速和毛利率提升",
+        "早期SaaS": "PS + ARR（年度经常性收入）+ NDR（净收入留存率）"
+      }
+    },
+
+    "stage_1_to_100_early": {
+      "stage_name": "1-100早期（盈利不稳定）",
+      "characteristics": {
+        "profitability": "刚实现盈利或盈亏平衡",
+        "growth": "高速增长（50%+）",
+        "focus": "规模化、市场份额",
+        "risk": "中高"
+      },
+      "primary_methods": [
+        {
+          "method": "PEG（市盈率相对盈利增长比率）",
+          "application": "高增长但有盈利的公司",
+          "formula": "PE / 预期增长率",
+          "interpretation": {
+            "PEG<1": "低估",
+            "PEG=1-2": "合理",
+            "PEG>2": "高估"
+          },
+          "caveats": [
+            "适用于增长率20-50%的公司",
+            "超高增长率（>100%）PEG失真",
+            "需要考虑增长可持续性"
+          ]
+        },
+        {
+          "method": "PSG（市销率相对增速）",
+          "application": "高增长但盈利不稳定的公司",
+          "formula": "PS / 营收增长率",
+          "interpretation": "PSG<1视为合理"
+        },
+        {
+          "method": "动态PE",
+          "application": "盈利快速提升的公司",
+          "formula": "当前市值 / 预测下一年盈利",
+          "note": "用远期PE（Forward PE）而非静态PE"
+        }
+      ],
+      "transition_signals": [
+        "连续两个季度盈利",
+        "营收增速>50%且毛利率稳定",
+        "经营现金流转正"
+      ]
+    },
+
+    "stage_1_to_100_middle": {
+      "stage_name": "1-100中期（盈利稳定）",
+      "characteristics": {
+        "profitability": "稳定盈利",
+        "growth": "中高速增长（20-50%）",
+        "focus": "盈利质量、市场份额",
+        "risk": "中等"
+      },
+      "primary_methods": [
+        {
+          "method": "PE（市盈率）",
+          "application": "盈利稳定的成长股",
+          "formula": "市值 / 净利润",
+          "benchmarks": {
+            "高速成长（30%+）": "30-50x",
+            "中速成长（20-30%）": "20-30x",
+            "稳健成长（10-20%）": "15-20x"
+          },
+          "a_share_premium_discount": {
+            "AI/半导体": "+30-50%溢价",
+            "新能源/光伏": "-20%折价（产能过剩担忧）",
+            "龙头白马": "+20%溢价"
+          }
+        },
+        {
+          "method": "DCF（现金流折现）",
+          "application": "现金流可预测的公司",
+          "key_parameters": {
+            "WACC": "8-12%（A股科技股）",
+            "永续增长率": "2-3%",
+            "预测期": "5-10年"
+          },
+          "sensitivity": "需做WACC和增长率敏感性分析"
+        },
+        {
+          "method": "PE透支年份数法",
+          "application": "判断泡沫程度",
+          "formula": "当前PE / (1+增长率)^n - 1",
+          "thresholds": {
+            "透支3年": "警惕",
+            "透支5年": "极限",
+            "透支>5年": "严重泡沫"
+          },
+          "example": "宁德时代2021年7月开始透支3年"
+        }
+      ]
+    },
+
+    "maturity_stage": {
+      "stage_name": "成熟期",
+      "characteristics": {
+        "profitability": "稳定高盈利",
+        "growth": "低速增长（0-10%）",
+        "focus": "现金流、分红",
+        "risk": "低"
+      },
+      "primary_methods": [
+        {
+          "method": "PE（市盈率）",
+          "benchmarks": "10-20x",
+          "note": "给稳定性溢价，给成长性折价"
+        },
+        {
+          "method": "PB（市净率）",
+          "application": "金融、重资产公司",
+          "formula": "市值 / 净资产",
+          "benchmarks": "1-3x"
+        },
+        {
+          "method": "股息率",
+          "application": "价值型科技股",
+          "formula": "年度股息 / 股价",
+          "benchmarks": "3-5%+"
+        },
+        {
+          "method": "EV/EBITDA",
+          "application": "资本密集型公司",
+          "formula": "(市值 + 净债务) / EBITDA"
+        }
+      ]
+    }
+  },
+
+  "sector_specific_valuation": {
+    "AI算力": {
+      "current_stage": "1-100早期",
+      "primary_method": "PS + PEG",
+      "key_metrics": ["AI相关收入占比", "毛利率", "订单储备"],
+      "valuation_range": {
+        "PS": "10-20x（AI业务）",
+        "Forward PE": "25-40x"
+      },
+      "special_note": "英伟达逻辑 - 业绩兑现期用PE，但给高倍数"
+    },
+
+    "AI芯片": {
+      "current_stage": "0-1转1-100",
+      "primary_method": "PS → PEG",
+      "key_metrics": ["量产能力", "客户突破", "国产化率"],
+      "valuation_range": {
+        "PS": "15-30x（若未盈利）",
+        "Forward PE": "30-50x（若盈利）"
+      }
+    },
+
+    "AI应用/SaaS": {
+      "current_stage": "0-1",
+      "primary_method": "PS + ARR",
+      "key_metrics": [
+        "ARR（年度经常性收入）",
+        "NDR（净收入留存率）",
+        "CAC（获客成本）",
+        "LTV/CAC"
+      ],
+      "valuation_range": {
+        "PS/ARR": "10-20x（优质SaaS）",
+        "NDR_threshold": ">120%为优质"
+      }
+    },
+
+    "半导体": {
+      "current_stage": "周期性波动",
+      "primary_method": "周期PE + PB",
+      "cyclical_features": {
+        "upturn": "给高PE（预期反转）",
+        "peak": "给低PE（业绩最好但预期向下）",
+        "downturn": "看PB（安全边际）"
+      },
+      "key_metrics": [
+        "产能利用率",
+        "库存天数",
+        "硅片价格",
+        "国产化率"
+      ],
+      "valuation_range": {
+        "PE": "15-40x（视周期位置）",
+        "PB": "2-5x"
+      }
+    },
+
+    "新能源车": {
+      "current_stage": "1-100后期",
+      "primary_method": "PE + PS",
+      "key_metrics": [
+        "渗透率",
+        "月度销量",
+        "市占率",
+        "毛利率"
+      ],
+      "valuation_range": {
+        "整车": "20-40x PE",
+        "电池": "25-35x PE",
+        "零部件": "15-25x PE"
+      },
+      "red_flags": [
+        "渗透率>50%（增长放缓）",
+        "PE>50x",
+        "价格战加剧（毛利率下滑）"
+      ]
+    },
+
+    "消费电子": {
+      "current_stage": "爆款驱动",
+      "primary_method": "PE（有爆款时）+ PS（无爆款时）",
+      "key_metrics": [
+        "出货量",
+        "渠道库存",
+        "换机周期",
+        "良率"
+      ],
+      "valuation_range": {
+        "有爆款": "20-30x PE",
+        "无爆款": "10-15x PE",
+        "供应链龙头": "+20-30%溢价"
+      }
+    },
+
+    "机器人": {
+      "current_stage": "0-1",
+      "primary_method": "PS + 用户价值",
+      "key_metrics": [
+        "量产进度",
+        "成本下降曲线",
+        "应用场景突破"
+      ],
+      "valuation_range": {
+        "PS": "10-20x",
+        "speculative": "高度投机，谨慎参与"
+      }
+    },
+
+    "SaaS软件": {
+      "current_stage": "1-100",
+      "primary_method": "PS + ARR",
+      "key_metrics": [
+        "ARR",
+        "NDR",
+        "毛利率",
+        "自由现金流"
+      ],
+      "valuation_range": {
+        "高增长（>50%）": "15-25x PS",
+        "中增长（30-50%）": "10-15x PS",
+        "低增长（<30%）": "5-10x PS"
+      },
+      "quality_thresholds": {
+        "NDR": ">120%优秀，>110%良好",
+        "毛利率": ">70%优秀，>60%良好",
+        "FCF_margin": "转正为佳"
+      }
+    }
+  },
+
+  "valuation_red_flags": {
+    "universal": [
+      "估值超过历史分位80%",
+      "可比公司估值折价>50%",
+      "机构开始下调评级",
+      "大股东减持"
+    ],
+    "stage_specific": {
+      "0-1": [
+        "烧钱速度>现金储备/12（<12个月生存期）",
+        "用户增长停滞或CAC飙升",
+        "商业模式不清晰或持续亏损"
+      ],
+      "1-100": [
+        "PE透支>5年",
+        "增速连续两个季度下滑",
+        "毛利率持续下滑"
+      ],
+      "maturity": [
+        "PE>30x但增速<10%",
+        "营收增速<利润增速（利润质量差）",
+        "FCF持续为负"
+      ]
+    }
+  },
+
+  "a_share_vs_us_tech": {
+    "premium_discount_factors": {
+      "A股溢价因素": [
+        "国产替代逻辑",
+        "流动性充裕",
+        "散户参与度高",
+        "政策支持（科创板、创业板）"
+      ],
+      "A股折价因素": [
+        "公司治理担忧",
+        "财务透明度",
+        "技术创新能力（vs 美股龙头）",
+        "地缘政治风险"
+      ]
+    },
+    "typical_gap": {
+      "same_sector_same_stage": "A股通常比美股折价20-30%",
+      "exception": "国产替代逻辑可给溢价30-50%"
+    }
+  },
+
+  "practical_application": {
+    "valuation_checklist": [
+      "1. 确定公司所处阶段（0-1 / 1-100早期 / 1-100中期 / 成熟期）",
+      "2. 选择主要估值方法（PS / PEG / PE / DCF）",
+      "3. 查找可比公司估值",
+      "4. 计算PE透支年份数",
+      "5. 检查行业特异性指标",
+      "6. 判断估值分位（高估/合理/低估）",
+      "7. 评估A股相对美股的溢价/折价",
+      "8. 结合N字型位置判断（A-B可给高估值，B-C需谨慎，C-D看业绩兑现）"
+    ],
+    "n_shaped_integration": {
+      "A_to_B": "可用高估值（PS、PSG），容忍度较高",
+      "B_to_C": "估值回调，等待C点确认",
+      "C_point": "业绩释放期，切换到PE/PEG，C点重仓",
+      "C_to_D": "戴维斯双击，估值消化，看透支年份数"
+    }
+  }
+}

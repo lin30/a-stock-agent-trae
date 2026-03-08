@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A股分析Agent - 可视化决策系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <!-- 头部 -->
+        <header class="header">
+            <h1>📈 A股分析Agent</h1>
+            <p class="subtitle">方法论驱动的智能投资决策系统</p>
+            <div class="market-info" id="marketInfo">
+                <span class="loading">加载市场数据...</span>
+            </div>
+        </header>
+
+        <!-- 决策链路可视化 -->
+        <section class="decision-flow">
+            <h2>🔄 决策链路</h2>
+            <div class="flow-container">
+                <div class="flow-step" data-step="input">
+                    <div class="step-number">1</div>
+                    <div class="step-content">
+                        <h3>输入</h3>
+                        <div class="input-area">
+                            <input type="text" id="industryInput" placeholder="输入行业名称（如：机器人）">
+                            <button onclick="analyzeIndustry()" class="btn-primary">🔍 分析</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step" data-step="methodology">
+                    <div class="step-number">2</div>
+                    <div class="step-content">
+                        <h3>选择方法论</h3>
+                        <div class="methodology-selector" id="methodologySelector">
+                            <label>
+                                <input type="radio" name="methodologyFilter" value="all" checked onchange="loadMethodologies()">
+                                全部方法论
+                            </label>
+                            <label>
+                                <input type="radio" name="methodologyFilter" value="factor" onchange="loadMethodologies()">
+                                按因子过滤
+                            </label>
+                            <label>
+                                <input type="radio" name="methodologyFilter" value="type" onchange="loadMethodologies()">
+                                按类型过滤
+                            </label>
+                        </div>
+                        <div class="methodology-list" id="methodologyList">
+                            <div class="loading">加载中...</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step" data-step="data">
+                    <div class="step-number">3</div>
+                    <div class="step-content">
+                        <h3>真实市场数据</h3>
+                        <div class="data-display" id="marketDataDisplay">
+                            <p class="placeholder">分析后将显示真实市场数据</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step" data-step="analysis">
+                    <div class="step-number">4</div>
+                    <div class="step-content">
+                        <h3>三层深度分析</h3>
+                        <div class="analysis-layers">
+                            <div class="layer-card" id="philosophyLayer">
+                                <div class="layer-header">理念层 (25%)</div>
+                                <div class="layer-body">投资哲学适配度</div>
+                            </div>
+                            <div class="layer-card" id="strategyLayer">
+                                <div class="layer-header">策略层 (25%)</div>
+                                <div class="layer-body">选股标准验证</div>
+                            </div>
+                            <div class="layer-card" id="executionLayer">
+                                <div class="layer-header">执行层 (30%) ⭐</div>
+                                <div class="layer-body">买卖条件验证</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step" data-step="scoring">
+                    <div class="step-number">5</div>
+                    <div class="step-content">
+                        <h3>综合评分</h3>
+                        <div class="scoring-display" id="scoringDisplay">
+                            <div class="score-breakdown">
+                                <div class="score-item">
+                                    <span class="label">方法论质量 (20%)</span>
+                                    <span class="value" id="qualityScore">-</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="label">理念层适配 (25%)</span>
+                                    <span class="value" id="philosophyScore">-</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="label">策略层得分 (25%)</span>
+                                    <span class="value" id="strategyScore">-</span>
+                                </div>
+                                <div class="score-item">
+                                    <span class="label">执行层信号 (30%)</span>
+                                    <span class="value" id="executionScore">-</span>
+                                </div>
+                            </div>
+                            <div class="overall-score" id="overallScore">
+                                <div class="score-value">-</div>
+                                <div class="score-rating">等待分析</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flow-arrow">↓</div>
+
+                <div class="flow-step" data-step="output">
+                    <div class="step-number">6</div>
+                    <div class="step-content">
+                        <h3>多方法论对比</h3>
+                        <div class="comparison-chart" id="comparisonChart">
+                            <p class="placeholder">分析后将显示对比图表</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 分析结果 -->
+        <section class="results-section" id="resultsSection" style="display:none;">
+            <h2>📊 分析结果</h2>
+
+            <!-- 评级共识 -->
+            <div class="result-card consensus-card">
+                <h3>评级共识</h3>
+                <div class="consensus-content" id="consensusContent">
+                    <!-- 动态填充 -->
+                </div>
+            </div>
+
+            <!-- 方法论对比表格 -->
+            <div class="result-card">
+                <h3>方法论对比</h3>
+                <div class="comparison-table-wrapper">
+                    <table class="comparison-table" id="comparisonTable">
+                        <thead>
+                            <tr>
+                                <th>方法论</th>
+                                <th>类型</th>
+                                <th>评分</th>
+                                <th>评级</th>
+                                <th>理念层</th>
+                                <th>策略层</th>
+                                <th>执行层</th>
+                                <th>操作</th>
+                            </tr>
+                        </thead>
+                        <tbody id="comparisonTableBody">
+                            <!-- 动态填充 -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 详细分析 -->
+            <div class="result-card detail-card" id="detailCard" style="display:none;">
+                <h3>详细分析</h3>
+                <div id="detailContent">
+                    <!-- 动态填充 -->
+                </div>
+            </div>
+
+            <!-- 推荐列表 -->
+            <div class="result-card">
+                <h3>💡 推荐的方法论</h3>
+                <div class="recommendations" id="recommendations">
+                    <!-- 动态填充 -->
+                </div>
+            </div>
+        </section>
+
+        <!-- 命令面板 -->
+        <section class="commands-section">
+            <h2>⚡ 快速命令</h2>
+            <div class="commands-grid">
+                <div class="command-card" onclick="listMethodologies()">
+                    <div class="command-icon">📋</div>
+                    <div class="command-title">查看所有方法论</div>
+                    <div class="command-desc">显示已提取的投资方法论列表</div>
+                </div>
+
+                <div class="command-card" onclick="showStats()">
+                    <div class="command-icon">📊</div>
+                    <div class="command-title">统计信息</div>
+                    <div class="command-desc">查看方法论库的统计数据</div>
+                </div>
+
+                <div class="command-card" onclick="testMethodologies()">
+                    <div class="command-icon">🧪</div>
+                    <div class="command-title">测试方法论</div>
+                    <div class="command-desc">运行正确性测试</div>
+                </div>
+
+                <div class="command-card" onclick="refreshMarketData()">
+                    <div class="command-icon">🔄</div>
+                    <div class="command-title">刷新市场数据</div>
+                    <div class="command-desc">获取最新的A股市场数据</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 日志输出 -->
+        <section class="logs-section">
+            <h2 onclick="toggleLogs()" style="cursor:pointer;">
+                📝 执行日志 <span class="toggle-icon">▼</span>
+            </h2>
+            <div class="logs-container" id="logsContainer">
+                <div class="log-entry">
+                    <span class="log-time">系统</span>
+                    <span class="log-message">系统初始化完成，等待操作...</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

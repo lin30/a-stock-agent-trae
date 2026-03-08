@@ -1,0 +1,429 @@
+{
+  "version": "1.0",
+  "updated_at": "2026-01-15T14:52:21.648137",
+  "total_cases": 6,
+  "cases": [
+    {
+      "id": "mobile_internet_2010_2015",
+      "name": "移动互联网浪潮",
+      "industry": "TMT",
+      "period_start": "2010-01-01",
+      "period_end": "2015-12-31",
+      "description": "智能手机普及，3G/4G网络建设，移动应用爆发",
+      "stages": [
+        {
+          "date": "2010-06",
+          "stage": "A点",
+          "price": 1000,
+          "market_cap": 500,
+          "penetration_rate": 5,
+          "narrative": "iPhone4发布，智能手机起步",
+          "signal": "观察"
+        },
+        {
+          "date": "2011-06",
+          "stage": "B点",
+          "price": 1500,
+          "market_cap": 800,
+          "penetration_rate": 15,
+          "narrative": "微信发布，移动互联网渗透",
+          "signal": "买入"
+        },
+        {
+          "date": "2012-06",
+          "stage": "C点",
+          "price": 2500,
+          "market_cap": 1500,
+          "penetration_rate": 35,
+          "narrative": "4G发牌，移动支付爆发",
+          "signal": "重仓"
+        },
+        {
+          "date": "2014-06",
+          "stage": "D点",
+          "price": 4000,
+          "market_cap": 2500,
+          "penetration_rate": 65,
+          "narrative": "滴滴大战，O2O烧钱",
+          "signal": "减仓"
+        },
+        {
+          "date": "2015-06",
+          "stage": "E点",
+          "price": 3500,
+          "market_cap": 2000,
+          "penetration_rate": 80,
+          "narrative": "流量红利见顶",
+          "signal": "观望"
+        }
+      ],
+      "benchmark_returns": [
+        0.1,
+        0.25,
+        0.45,
+        0.6,
+        0.55,
+        0.4
+      ],
+      "sector_returns": [
+        0.2,
+        0.5,
+        1.2,
+        2.5,
+        2.0,
+        1.5
+      ],
+      "actual_stocks": [
+        "掌趣科技",
+        "中青宝",
+        "东方财富",
+        "网宿科技"
+      ]
+    },
+    {
+      "id": "tws_2018_2021",
+      "name": "TWS真无线耳机",
+      "industry": "消费电子",
+      "period_start": "2018-01-01",
+      "period_end": "2021-12-31",
+      "description": "AirPods引领，蓝牙5.0普及，真无线耳机爆发",
+      "stages": [
+        {
+          "date": "2018-09",
+          "stage": "A点",
+          "price": 50,
+          "market_cap": 100,
+          "penetration_rate": 3,
+          "narrative": "AirPods 1发布，市场观望",
+          "signal": "观察"
+        },
+        {
+          "date": "2019-05",
+          "stage": "B点",
+          "price": 80,
+          "market_cap": 200,
+          "penetration_rate": 10,
+          "narrative": "降噪技术成熟，安卓跟进",
+          "signal": "买入"
+        },
+        {
+          "date": "2019-10",
+          "stage": "C点",
+          "price": 120,
+          "market_cap": 500,
+          "penetration_rate": 25,
+          "narrative": "AirPods Pro爆款，渗透加速",
+          "signal": "重仓"
+        },
+        {
+          "date": "2020-10",
+          "stage": "D点",
+          "price": 180,
+          "market_cap": 800,
+          "penetration_rate": 50,
+          "narrative": "竞争加剧，价格战开始",
+          "signal": "减仓"
+        },
+        {
+          "date": "2021-06",
+          "stage": "E点",
+          "price": 150,
+          "market_cap": 600,
+          "penetration_rate": 70,
+          "narrative": "渗透率见顶，增速放缓",
+          "signal": "观望"
+        }
+      ],
+      "benchmark_returns": [
+        0.05,
+        0.15,
+        0.3,
+        0.45,
+        0.35,
+        0.2
+      ],
+      "sector_returns": [
+        0.3,
+        0.8,
+        1.5,
+        2.2,
+        1.8,
+        1.2
+      ],
+      "actual_stocks": [
+        "立讯精密",
+        "歌尔股份",
+        "漫步者",
+        "佳禾智能"
+      ]
+    },
+    {
+      "id": "ev_2019_2021",
+      "name": "新能源汽车",
+      "industry": "汽车",
+      "period_start": "2019-01-01",
+      "period_end": "2021-12-31",
+      "description": "特斯拉国产化，电池成本下降，政策驱动",
+      "stages": [
+        {
+          "date": "2019-06",
+          "stage": "A点",
+          "price": 200,
+          "market_cap": 1000,
+          "penetration_rate": 4,
+          "narrative": "补贴退坡，行业低谷",
+          "signal": "观察"
+        },
+        {
+          "date": "2019-11",
+          "stage": "B点",
+          "price": 280,
+          "market_cap": 1500,
+          "penetration_rate": 8,
+          "narrative": "Model 3国产，预期改善",
+          "signal": "买入"
+        },
+        {
+          "date": "2020-06",
+          "stage": "C点",
+          "price": 450,
+          "market_cap": 3000,
+          "penetration_rate": 15,
+          "narrative": "造车新势力崛起，C点重仓",
+          "signal": "重仓"
+        },
+        {
+          "date": "2021-04",
+          "stage": "D点",
+          "price": 800,
+          "market_cap": 6000,
+          "penetration_rate": 25,
+          "narrative": "芯片短缺，产能受限",
+          "signal": "减仓"
+        },
+        {
+          "date": "2021-11",
+          "stage": "E点",
+          "price": 700,
+          "market_cap": 5000,
+          "penetration_rate": 35,
+          "narrative": "竞争加剧，估值消化",
+          "signal": "观望"
+        }
+      ],
+      "benchmark_returns": [
+        -0.1,
+        0.1,
+        0.25,
+        0.4,
+        0.3,
+        0.15
+      ],
+      "sector_returns": [
+        0.2,
+        0.6,
+        2.5,
+        4.0,
+        3.0,
+        2.0
+      ],
+      "actual_stocks": [
+        "比亚迪",
+        "宁德时代",
+        "恩捷股份",
+        "天齐锂业"
+      ]
+    },
+    {
+      "id": "ai_2023_present",
+      "name": "AI大模型浪潮",
+      "industry": "TMT",
+      "period_start": "2023-01-01",
+      "period_end": "2024-12-31",
+      "description": "ChatGPT引爆，大模型军备竞赛，算力需求爆发",
+      "stages": [
+        {
+          "date": "2023-02",
+          "stage": "A点",
+          "price": 100,
+          "market_cap": 500,
+          "penetration_rate": 1,
+          "narrative": "ChatGPT发布，AI进入新纪元",
+          "signal": "观察"
+        },
+        {
+          "date": "2023-06",
+          "stage": "B点",
+          "price": 180,
+          "market_cap": 1000,
+          "penetration_rate": 5,
+          "narrative": "国内大模型发布，应用落地",
+          "signal": "买入"
+        },
+        {
+          "date": "2024-03",
+          "stage": "C点",
+          "price": 300,
+          "market_cap": 2500,
+          "penetration_rate": 15,
+          "narrative": "Killer App出现，商业化加速",
+          "signal": "重仓"
+        },
+        {
+          "date": "2024-12",
+          "stage": "D点",
+          "price": 450,
+          "market_cap": 4000,
+          "penetration_rate": 30,
+          "narrative": "算力瓶颈，成本压力",
+          "signal": "减仓"
+        }
+      ],
+      "benchmark_returns": [
+        0.05,
+        0.2,
+        0.35,
+        0.25
+      ],
+      "sector_returns": [
+        0.5,
+        1.2,
+        2.8,
+        2.0
+      ],
+      "actual_stocks": [
+        "中际旭创",
+        "浪潮信息",
+        "科大讯飞",
+        "金山办公"
+      ]
+    },
+    {
+      "id": "solar_warning_2020_2021",
+      "name": "光伏泡沫破裂（预警案例）",
+      "industry": "电力设备",
+      "period_start": "2020-01-01",
+      "period_end": "2021-12-31",
+      "description": "产能过剩，价格战，D点之后的陷阱",
+      "stages": [
+        {
+          "date": "2020-06",
+          "stage": "C点后期",
+          "price": 300,
+          "market_cap": 2000,
+          "penetration_rate": 20,
+          "narrative": "抢装潮，但产能已过剩",
+          "signal": "回避"
+        },
+        {
+          "date": "2021-03",
+          "stage": "D点初期",
+          "price": 250,
+          "market_cap": 1500,
+          "penetration_rate": 35,
+          "narrative": "价格战开始，利润压缩",
+          "signal": "回避"
+        },
+        {
+          "date": "2021-09",
+          "stage": "D点深化",
+          "price": 180,
+          "market_cap": 1000,
+          "penetration_rate": 50,
+          "narrative": "头部企业亏损，行业出清",
+          "signal": "回避"
+        },
+        {
+          "date": "2021-12",
+          "stage": "E点",
+          "price": 150,
+          "market_cap": 800,
+          "penetration_rate": 60,
+          "narrative": "产能出清中，等待新周期",
+          "signal": "观察"
+        }
+      ],
+      "benchmark_returns": [
+        0.2,
+        0.1,
+        -0.1,
+        -0.2
+      ],
+      "sector_returns": [
+        0.3,
+        -0.2,
+        -0.5,
+        -0.4
+      ],
+      "actual_stocks": [
+        "隆基绿能",
+        "通威股份",
+        "阳光电源"
+      ]
+    },
+    {
+      "id": "semiconductor_equipment_2019_2021",
+      "name": "半导体设备国产化",
+      "industry": "电子",
+      "period_start": "2019-01-01",
+      "period_end": "2021-12-31",
+      "description": "国产替代加速，设备商黄金时期",
+      "stages": [
+        {
+          "date": "2019-05",
+          "stage": "B点初期",
+          "price": 100,
+          "market_cap": 200,
+          "penetration_rate": 5,
+          "narrative": "国产替代逻辑启动",
+          "signal": "买入"
+        },
+        {
+          "date": "2020-03",
+          "stage": "C点",
+          "price": 200,
+          "market_cap": 500,
+          "penetration_rate": 12,
+          "narrative": "疫情催化，设备缺口",
+          "signal": "重仓"
+        },
+        {
+          "date": "2021-06",
+          "stage": "C点后期",
+          "price": 350,
+          "market_cap": 900,
+          "penetration_rate": 22,
+          "narrative": "订单饱满，产能扩张",
+          "signal": "持有"
+        },
+        {
+          "date": "2021-12",
+          "stage": "D点初期",
+          "price": 400,
+          "market_cap": 1000,
+          "penetration_rate": 30,
+          "narrative": "估值高位，增速放缓",
+          "signal": "减仓"
+        }
+      ],
+      "benchmark_returns": [
+        0.1,
+        0.3,
+        0.5,
+        0.4
+      ],
+      "sector_returns": [
+        0.8,
+        2.5,
+        3.5,
+        2.8
+      ],
+      "actual_stocks": [
+        "北方华创",
+        "中微公司",
+        "盛美上海",
+        "华海清科"
+      ]
+    }
+  ]
+}

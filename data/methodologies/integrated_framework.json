@@ -1,0 +1,243 @@
+{
+  "framework_name": "科技投资-叙事经济学整合框架",
+  "description": "将科技投资方法论（术）与叙事经济学（道）结合，形成完整的投资决策体系",
+  "version": "1.0",
+  "updated_at": "2025-01-15",
+
+  "integration_philosophy": {
+    "core_idea": "叙事经济学是'道'（估值底层逻辑），科技投资方法论是'术'（具体操作）",
+    "relationship": "互补关系，不是替代关系",
+    "key_insight": "科技投资的胜负手是C点，但C点的底气来自叙事验证"
+  },
+
+  "two_methodologies": {
+    "narrative_economics": {
+      "role": "道（底层逻辑）",
+      "questions": [
+        "天花板有多高？（空间大小）",
+        "折现率是多少？（风险偏好）",
+        "叙事可信吗？（逻辑闭环）"
+      ],
+      "outputs": ["合理PE区间", "叙事强度", "共识程度"]
+    },
+    "tech_investment": {
+      "role": "术（具体操作）",
+      "questions": [
+        "处于哪个阶段？（四阶段定位）",
+        "在N字型哪里？（A-B-C-D定位）",
+        "C点到了吗？（重仓时机）"
+      ],
+      "outputs": ["配置方向", "买卖时机", "仓位管理"]
+    }
+  },
+
+  "integration_matrix": {
+    "A_to_B_stage": {
+      "stage_name": "A-B阶段（拔估值）",
+      "narrative_role": "叙事形成期，空间叙事开始构建",
+      "tech_role": "爆款出现，配置巨头",
+      "combined_strategy": {
+        "narrative_focus": "评估天花板高度是否可信",
+        "tech_focus": "判断爆款是否能开启四阶段",
+        "action": "小仓位试水，验证叙事",
+        "position": "10-20%仓位",
+        "key_question": "这个叙事能讲多大天花板？"
+      },
+      "examples": [
+        {
+          "case": "ChatGPT发布（2023初）",
+          "narrative": "AI重塑一切，天花板无限",
+          "tech": "第一阶段，配置微软英伟达",
+          "combined": "叙事可信+阶段明确=可以参与"
+        }
+      ]
+    },
+
+    "B_to_C_stage": {
+      "stage_name": "B-C阶段（杀估值）",
+      "narrative_role": "叙事验证期，质疑和分化",
+      "tech_role": "估值回调，坚守核心舱",
+      "combined_strategy": {
+        "narrative_focus": "判断叙事是否证伪，天花板是否下调",
+        "tech_focus": "不轻易减仓，确保C点重仓",
+        "action": "坚守或小幅加仓，等待验证",
+        "position": "保持仓位，等待C点",
+        "key_question": "叙事被证伪了吗？天花板还在吗？"
+      },
+      "examples": [
+        {
+          "case": "AI 2023年6-11月",
+          "narrative": "AI天花板仍在，只是折现率上升",
+          "tech": "B-C回调，中际旭创跌50%",
+          "combined": "叙事未证伪+正常回调=坚守"
+        }
+      ]
+    },
+
+    "C_point": {
+      "stage_name": "C点（关键点）",
+      "narrative_role": "叙事验证期，天花板明确",
+      "tech_role": "业绩释放开始，敢于重仓",
+      "combined_strategy": {
+        "narrative_focus": "天花板高度确认，折现率下降",
+        "tech_focus": "C点重仓，胜负手",
+        "action": "大幅加仓，重仓核心受益",
+        "position": "30-50%仓位",
+        "key_question": "叙事验证+折现率下降=C点重仓"
+      },
+      "checklist": [
+        "天花板高度明确（有测算、有逻辑）",
+        "业绩开始兑现（订单、产能、增速）",
+        "折现率下降（风险偏好提升）",
+        "四阶段定位清晰（知道在哪个阶段）"
+      ],
+      "examples": [
+        {
+          "case": "中际旭创2023年底",
+          "narrative": "AI算力需求验证，天花板明确",
+          "tech": "C点确认，业绩释放",
+          "combined": "叙事验证+C点=重仓机会"
+        }
+      ]
+    },
+
+    "C_to_D_stage": {
+      "stage_name": "C-D阶段（戴维斯双击）",
+      "narrative_role": "叙事普及期，共识形成",
+      "tech_role": "业绩兑现，寻找卖点",
+      "combined_strategy": {
+        "narrative_focus": "天花板是否被充分定价",
+        "tech_focus": "PE透支年份数，寻找卖点",
+        "action": "逐步减仓，避免高位接盘",
+        "position": "从重仓到减仓",
+        "key_question": "共识极端化了吗？透支几年了？"
+      },
+      "exit_signals": [
+        "PE透支超过3年（警惕）",
+        "PE透支超过5年（极限）",
+        "天花板被充分定价（所有人都相信）",
+        "折现率开始上升（风险偏好下降）"
+      ],
+      "examples": [
+        {
+          "case": "宁德时代2021年",
+          "narrative": "新能源车天花板充分定价",
+          "tech": "PE透支3年，进入D点",
+          "combined": "叙事普及+估值透支=卖出"
+        }
+      ]
+    }
+  },
+
+  "decision_tree": {
+    "step_1": {
+      "question": "空间叙事可信吗？",
+      "yes": "进入Step 2",
+      "no": "放弃或观察"
+    },
+    "step_2": {
+      "question": "天花板有多高？（空间大小）",
+      "high": "高天花板（10倍+）→ 可以给高估值",
+      "medium": "中等天花板（3-5倍）→ 估值适中",
+      "low": "低天花板（2倍以下）→ 估值保守"
+    },
+    "step_3": {
+      "question": "处于四阶段哪个位置？",
+      "stage_1": "第一阶段→ 配置巨头，小仓位",
+      "stage_2": "第二阶段→ 配置基础设施",
+      "stage_3": "第三阶段→ 配置产业链关键环节",
+      "stage_4": "第四阶段→ 配置供需缺口"
+    },
+    "step_4": {
+      "question": "在N字型哪个位置？",
+      "A_to_B": "A-B→ 叙事形成期，小仓位参与",
+      "B_to_C": "B-C→ 叙事验证期，坚守核心",
+      "C_point": "C点→ 叙事验证+业绩释放，重仓",
+      "C_to_D": "C-D→ 叙事普及期，寻找卖点"
+    },
+    "step_5": {
+      "question": "折现率是多少？（风险偏好）",
+      "high": "高折现率（12%+）→ 控制仓位",
+      "medium": "中折现率（8-12%）→ 正常仓位",
+      "low": "低折现率（<8%）→ 可以重仓"
+    }
+  },
+
+  "practical_examples": [
+    {
+      "example": "AI投资（2023至今）",
+      "narrative_analysis": {
+        "ceiling": "极高（AI可能重塑所有行业）",
+        "discount_rate": "波动大（7-15%）",
+        "narrative_strength": "极强（全球共识）"
+      },
+      "tech_analysis": {
+        "stage": "第三阶段（AI芯片）",
+        "n_shaped_position": "C-D阶段",
+        "c_point_signal": "2023年底业绩开始兑现"
+      },
+      "integrated_decision": "天花板高+叙事强+C点确认=重仓AI芯片和算力"
+    },
+    {
+      "example": "新能源车（2020-2021）",
+      "narrative_analysis": {
+        "ceiling": "中高（电动化渗透率50%+）",
+        "discount_rate": "下降（7%→5%）",
+        "narrative_strength": "强（全球共识）"
+      },
+      "tech_analysis": {
+        "stage": "第四阶段（供需缺口）",
+        "n_shaped_position": "C-D阶段",
+        "c_point_signal": "2020年中渗透率突破5%"
+      },
+      "integrated_decision": "天花板明确+折现率下降+C点=重仓宁德时代等"
+    },
+    {
+      "example": "机器人（当前）",
+      "narrative_analysis": {
+        "ceiling": "高（人形机器人潜在空间大）",
+        "discount_rate": "高（技术不确定性大）",
+        "narrative_strength": "弱（尚无C端爆款）"
+      },
+      "tech_analysis": {
+        "stage": "第一阶段到第二阶段过渡",
+        "n_shaped_position": "A点附近",
+        "c_point_signal": "等待爆款验证"
+      },
+      "integrated_decision": "天花板高但折现率高+阶段早期=小仓位观察或等待C点"
+    }
+  ],
+
+  "risk_control": {
+    "narrative_risk": {
+      "risk": "叙事证伪（天花板无法达到）",
+      "signal": "爆款遇冷、技术路线失败、巨头退出",
+      "action": "立即止损，不要期待反转"
+    },
+    "tech_risk": {
+      "risk": "四阶段判断错误（跌回前阶段）",
+      "signal": "渗透率停滞、竞争格局恶化",
+      "action": "减仓或退出"
+    },
+    "combined_risk": {
+      "risk": "叙事证伪+阶段错误=双杀",
+      "prevention": "分批建仓、动态验证、设置止损"
+    }
+  },
+
+  "summary": {
+    "core_formula": "投资收益 = 天花板高度 × 折现率弹性 × 阶段匹配度",
+    "success_factors": [
+      "高天花板（空间大）",
+      "低折现率（风险偏好高）",
+      "明确的阶段定位（知道在四阶段哪里）",
+      "C点重仓（胜负手）"
+    ],
+    "common_mistakes": [
+      "只看天花板，忽视折现率（A-B高位接盘）",
+      "只看阶段，忽视叙事（B-C恐慌割肉）",
+      "叙事证伪后还坚守（价值陷阱）",
+      "C点犹豫不决（错过主升浪）"
+    ]
+  }
+}

@@ -1,0 +1,329 @@
+{
+  "time": 1768551952.853248,
+  "results": [
+    {
+      "name": "脑机接口",
+      "stage": "0-1突破期",
+      "eval_mode": "narrative",
+      "score": 31.7,
+      "s_curve_x": 15,
+      "s_curve_y": 15,
+      "n_pos": "A点附近",
+      "action": "配置巨头相关（如Neuralink供应链）",
+      "stocks": [
+        {
+          "code": "301293",
+          "name": "三博脑科",
+          "price": 82.21,
+          "trend": "up",
+          "ma20": 73.49,
+          "rsi": 66.4,
+          "score": 45,
+          "reasons": [
+            "营收稳增 (>15%)",
+            "PS较高 (999.0)",
+            "🔥叙事火热 (换手18.69%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": 20.3,
+          "extra_label": "换手率",
+          "extra_value": 18.7
+        },
+        {
+          "code": "300459",
+          "name": "汤姆猫",
+          "price": 5.36,
+          "trend": "up",
+          "ma20": 4.99,
+          "rsi": 65.1,
+          "score": 20,
+          "reasons": [
+            "PS较高 (999.0)",
+            "关注度高 (换手11.74%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": -19.8,
+          "extra_label": "换手率",
+          "extra_value": 11.7
+        },
+        {
+          "code": "002173",
+          "name": "创新医疗",
+          "price": 29.2,
+          "trend": "up",
+          "ma20": 26.35,
+          "rsi": 64.1,
+          "score": 30,
+          "reasons": [
+            "PS较高 (999.0)",
+            "🔥叙事火热 (换手24.68%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": -2.1,
+          "extra_label": "换手率",
+          "extra_value": 24.7
+        }
+      ]
+    },
+    {
+      "name": "商业航天",
+      "stage": "0-1突破期",
+      "eval_mode": "narrative",
+      "score": 5.0,
+      "s_curve_x": 15,
+      "s_curve_y": 15,
+      "n_pos": "A点附近",
+      "action": "配置卫星通信、军工电子",
+      "stocks": [
+        {
+          "code": "603712",
+          "name": "七一二",
+          "price": 21.73,
+          "trend": "up",
+          "ma20": 21.09,
+          "rsi": 60.1,
+          "score": 10,
+          "reasons": [
+            "PS较高 (999.0)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": -25.9,
+          "extra_label": "换手率",
+          "extra_value": 3.7
+        },
+        {
+          "code": "002465",
+          "name": "海格通信",
+          "price": 21.56,
+          "trend": "up",
+          "ma20": 17.73,
+          "rsi": 70.6,
+          "score": 0,
+          "reasons": [
+            "PS较高 (999.0)",
+            "关注度低 (换手0.51%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": -16.2,
+          "extra_label": "换手率",
+          "extra_value": 0.5
+        }
+      ]
+    },
+    {
+      "name": "量子计算",
+      "stage": "0-1前夜",
+      "eval_mode": "narrative",
+      "score": 35.0,
+      "s_curve_x": 15,
+      "s_curve_y": 15,
+      "n_pos": "A点之前",
+      "action": "暂不配置，关注国家政策",
+      "stocks": [
+        {
+          "code": "300520",
+          "name": "科大国创",
+          "price": 46.7,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 30,
+          "reasons": [
+            "PS较高 (999.0)",
+            "🔥叙事火热 (换手22.67%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": -24.2,
+          "extra_label": "换手率",
+          "extra_value": 22.7
+        },
+        {
+          "code": "688027",
+          "name": "国盾量子",
+          "price": 612.0,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 50,
+          "reasons": [
+            "营收爆发 (>50%)",
+            "PS较高 (999.0)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": 90.3,
+          "extra_label": "换手率",
+          "extra_value": 3.9
+        },
+        {
+          "code": "000555",
+          "name": "神州信息",
+          "price": 17.72,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 25,
+          "reasons": [
+            "营收稳增 (>15%)",
+            "PS较高 (999.0)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": 29.8,
+          "extra_label": "换手率",
+          "extra_value": 5.7
+        }
+      ]
+    },
+    {
+      "name": "光伏",
+      "stage": "1-100成熟期",
+      "eval_mode": "performance",
+      "score": 0.0,
+      "s_curve_x": 50,
+      "s_curve_y": 50,
+      "n_pos": "D点附近",
+      "action": "等待出清，关注新技术（钙钛矿）",
+      "stocks": [
+        {
+          "code": "601012",
+          "name": "隆基绿能",
+          "price": 18.73,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 0,
+          "reasons": [],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PEG",
+          "valuation_value": 999.0,
+          "growth_label": "利润增速",
+          "growth_value": 0.0,
+          "extra_label": "ROE",
+          "extra_value": 0.0
+        },
+        {
+          "code": "002459",
+          "name": "晶澳科技",
+          "price": 11.6,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 0,
+          "reasons": [],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PEG",
+          "valuation_value": 999.0,
+          "growth_label": "利润增速",
+          "growth_value": 0.0,
+          "extra_label": "ROE",
+          "extra_value": 0.0
+        },
+        {
+          "code": "600438",
+          "name": "通威股份",
+          "price": 20.02,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 0,
+          "reasons": [],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PEG",
+          "valuation_value": 999.0,
+          "growth_label": "利润增速",
+          "growth_value": 0.0,
+          "extra_label": "ROE",
+          "extra_value": 0.0
+        }
+      ]
+    },
+    {
+      "name": "固态电池",
+      "stage": "0-1到1-100过渡",
+      "eval_mode": "narrative",
+      "score": 0.0,
+      "s_curve_x": 15,
+      "s_curve_y": 15,
+      "n_pos": "B-C到C点",
+      "action": "配置材料端（电解质、正极）",
+      "stocks": [
+        {
+          "code": "300750",
+          "name": "宁德时代",
+          "price": 352.32,
+          "trend": "down",
+          "ma20": 368.47,
+          "rsi": 30.0,
+          "score": 0,
+          "reasons": [
+            "PS较高 (999.0)",
+            "关注度低 (换手0.75%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": 0.0,
+          "extra_label": "换手率",
+          "extra_value": 0.8
+        },
+        {
+          "code": "002594",
+          "name": "比亚迪",
+          "price": 95.86,
+          "trend": "flat",
+          "ma20": 0,
+          "rsi": 50,
+          "score": 0,
+          "reasons": [
+            "PS较高 (999.0)",
+            "关注度低 (换手1.1%)"
+          ],
+          "signal_type": "neutral",
+          "signal_text": "⚪ 观望",
+          "valuation_label": "PS",
+          "valuation_value": 999.0,
+          "growth_label": "营收增速",
+          "growth_value": 0.0,
+          "extra_label": "换手率",
+          "extra_value": 1.1
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,315 @@
+{
+  "framework_name": "科技细分赛道四阶段特征框架",
+  "description": "不同科技细分赛道在四阶段投资中的表现形态、关键指标和配置重点",
+  "version": "1.0",
+  "updated_at": "2025-01-15",
+
+  "four_stages_definition": {
+    "stage_1": {
+      "name": "第一阶段：巨头（爆款出现）",
+      "focus": "配置产业巨头",
+      "signal": "爆款产品/技术出现",
+      "typical_duration": "6-12个月",
+      "valuation_method": "市值/产值空间、PS"
+    },
+    "stage_2": {
+      "name": "第二阶段：基础设施（巨额资本开支）",
+      "focus": "配置基础设施",
+      "signal": "巨头开启巨额资本开支",
+      "typical_duration": "6-18个月",
+      "valuation_method": "PS、订单增长"
+    },
+    "stage_3": {
+      "name": "第三阶段：产业链关键环节（0-1完成）",
+      "focus": "配置产业链关键环节",
+      "signal": "产业链形成，技术实现产业化",
+      "typical_duration": "12-24个月",
+      "valuation_method": "PEG、PSG"
+    },
+    "stage_4": {
+      "name": "第四阶段：供需缺口（1-100过程）",
+      "focus": "配置供需缺口",
+      "signal": "需求爆发>供给增长",
+      "typical_duration": "12-36个月",
+      "valuation_method": "PE、PEG、DCF"
+    }
+  },
+
+  "sectors": [
+    {
+      "sector_name": "人工智能（AI）",
+      "sub_sectors": ["AI算力", "AI芯片", "AI应用", "AI软件"],
+      "characteristics": {
+        "cycle_length": "超长周期（5-10年）",
+        "volatility": "极高",
+        "key_risks": ["技术路线变革", "监管政策", "商业化不及预期"]
+      },
+      "current_stage": "第三阶段",
+      "stage_analysis": {
+        "stage_1": {
+          "time_period": "2022年底-2023年中",
+          "trigger": "ChatGPT发布",
+          "giants": ["微软(MSFT)", "英伟达(NVDA)", "谷歌(GOOGL)"],
+          "A_share_play": "映射概念股（光模块、服务器）"
+        },
+        "stage_2": {
+          "time_period": "2023年中-2024年",
+          "signal": "巨头资本开支激增",
+          "infrastructure": ["AI算力（GPU）", "数据中心", "光通信"],
+          "A_share_play": "中际旭创、工业富联、沪电股份"
+        },
+        "stage_3": {
+          "time_period": "2024年-2025年（当前）",
+          "signal": "AI芯片量产、产业链形成",
+          "key_links": ["AI芯片", "先进封装", "HBM存储"],
+          "A_share_play": "海光信息、寒武纪、长电科技"
+        },
+        "stage_4": {
+          "time_period": "2025年以后（预期）",
+          "signal": "C端应用爆发、供需缺口形成",
+          "supply_demand_gaps": ["机器人", "智能驾驶", "AI终端"],
+          "A_share_play": "科大讯飞、德赛西威、拓普集团"
+        }
+      },
+      "key_metrics": {
+        "daily": ["AI相关个股涨跌幅", "北向资金流向", "融资融券变化"],
+        "weekly": ["全球AI芯片出货量", "大模型参数规模", "API调用量"],
+        "monthly": ["AI算力需求", "AI应用下载量", "AI企业投融资"],
+        "quarterly": ["AI相关收入占比", "研发费用率", "毛利率"]
+      },
+      "leading_stocks": {
+        "US": ["英伟达 NVDA", "微软 MSFT", "谷歌 GOOGL"],
+        "A_share": ["中际旭创", "海光信息", "科大讯飞", "工业富联"]
+      }
+    },
+
+    {
+      "sector_name": "半导体",
+      "sub_sectors": ["数字芯片", "模拟芯片", "分立器件", "半导体设备", "半导体材料"],
+      "characteristics": {
+        "cycle_length": "3-4年周期性",
+        "volatility": "高（强周期属性）",
+        "key_risks": ["产能过剩", "技术迭代", "地缘政治"],
+        "special_note": "国产替代是A股半导体的重要alpha来源"
+      },
+      "current_stage": "第三阶段（国产替代逻辑）",
+      "stage_analysis": {
+        "stage_1": {
+          "trigger": "国产替代需求或技术突破",
+          "giants": ["中芯国际", "北方华创"],
+          "focus": "设备材料国产化"
+        },
+        "stage_2": {
+          "signal": "产能扩张、设备采购增加",
+          "infrastructure": ["晶圆厂", "封装测试厂"],
+          "A_share_play": "中芯国际、华虹半导体"
+        },
+        "stage_3": {
+          "signal": "国产化率提升、产业链成熟",
+          "key_links": ["半导体设备", "半导体材料", "EDA工具"],
+          "A_share_play": "北方华创、中微公司、沪硅产业"
+        },
+        "stage_4": {
+          "signal": "供需错配（缺货或过剩）",
+          "supply_demand_gaps": ["车规芯片", "功率半导体", "存储芯片"],
+          "A_share_play": "士兰微、杨杰科技、兆易创新"
+        }
+      },
+      "key_metrics": {
+        "daily": ["半导体指数", "个股涨跌"],
+        "weekly": ["晶圆产能利用率", "硅片价格", "存储价格"],
+        "monthly": ["全球半导体销售额", "中国半导体进口额", "国产化率"],
+        "quarterly": ["企业财报", "资本开支", "库存天数"]
+      },
+      "leading_stocks": {
+        "A_share": ["中芯国际", "北方华创", "中微公司", "兆易创新", "韦尔股份"]
+      }
+    },
+
+    {
+      "sector_name": "新能源车（EV）",
+      "sub_sectors": ["整车", "动力电池", "汽车电子", "充电桩"],
+      "characteristics": {
+        "cycle_length": "4-5年（已进入1-100）",
+        "volatility": "中高",
+        "key_risks": ["价格战", "补贴退坡", "产能过剩"],
+        "penetration_rate": "中国已超40%，进入成熟期"
+      },
+      "current_stage": "第四阶段后期（1-100）",
+      "stage_analysis": {
+        "stage_1": {
+          "time_period": "2019年",
+          "trigger": "特斯拉Model 3量产",
+          "giants": ["特斯拉(TSLA)", "比亚迪(002594)"],
+          "focus": "电动化技术验证"
+        },
+        "stage_2": {
+          "time_period": "2019-2020年",
+          "signal": "车企大规模建厂",
+          "infrastructure": ["充电桩", "换电站", "电网改造"],
+          "A_share_play": "特锐德、国电南瑞"
+        },
+        "stage_3": {
+          "time_period": "2020-2021年",
+          "signal": "产业链成熟、渗透率突破10%",
+          "key_links": ["动力电池", "电机电控", "热管理"],
+          "A_share_play": "宁德时代、汇川技术、三花智控"
+        },
+        "stage_4": {
+          "time_period": "2021年至今",
+          "signal": "渗透率超30%、供需分化",
+          "supply_demand_gaps": ["锂矿", "汽车电子", "智能驾驶"],
+          "A_share_play": "赣锋锂业、德赛西威、拓普集团"
+        }
+      },
+      "key_metrics": {
+        "daily": ["新能源车销量", "锂电原材料价格"],
+        "weekly": ["月度销量数据", "渗透率", "库存数据"],
+        "monthly": ["全球新能源车销量", "装机量", "产能利用率"],
+        "quarterly": ["车企财报", "电池价格", "市占率变化"]
+      },
+      "leading_stocks": {
+        "global": ["特斯拉 TSLA", "比亚迪 BYDDF"],
+        "A_share": ["宁德时代", "比亚迪", "理想汽车", "德赛西威"]
+      }
+    },
+
+    {
+      "sector_name": "消费电子",
+      "sub_sectors": ["智能手机", "TWS耳机", "AR/VR", "智能手表"],
+      "characteristics": {
+        "cycle_length": "1-3年（爆款驱动）",
+        "volatility": "高",
+        "key_risks": ["换机周期延长", "创新乏力", "库存积压"],
+        "special_note": "高度依赖苹果等巨头产品周期"
+      },
+      "current_stage": "爆款等待期",
+      "stage_analysis": {
+        "stage_1": {
+          "trigger": "爆款产品发布",
+          "examples": ["iPhone4(2011)", "AirPods(2019)"],
+          "giants": ["苹果", "华为", "小米"]
+        },
+        "stage_2": {
+          "signal": "供应链扩产",
+          "infrastructure": ["产线建设", "设备采购"],
+          "A_share_play": ["设备厂商", "组装厂"]
+        },
+        "stage_3": {
+          "signal": "供应链成熟、量产爬坡",
+          "key_links": ["核心元器件", "组装", "零部件"],
+          "A_share_play": ["立讯精密", "歌尔股份", "京东方"]
+        },
+        "stage_4": {
+          "signal": "渗透率饱和、供需反转",
+          "supply_demand_gaps": ["高端零部件", "新材料"],
+          "exit_signal": "库存积压、砍单"
+        }
+      },
+      "key_metrics": {
+        "daily": ["消费电子指数", "个股涨跌"],
+        "weekly": ["出货量数据", "渠道库存", "换机周期"],
+        "monthly": ["全球手机出货量", "TWS出货量", "AR/VR出货量"],
+        "quarterly": ["企业财报", "毛利率", "存货周转"]
+      },
+      "leading_stocks": {
+        "A_share": ["立讯精密", "歌尔股份", "京东方", "舜宇光学"]
+      }
+    },
+
+    {
+      "sector_name": "机器人",
+      "sub_sectors": ["工业机器人", "协作机器人", "人形机器人"],
+      "characteristics": {
+        "cycle_length": "尚处于0-1阶段",
+        "volatility": "极高",
+        "key_risks": ["技术不成熟", "成本过高", "应用场景不明确"],
+        "special_note": "人形机器人尚无C端爆款"
+      },
+      "current_stage": "第一阶段到第二阶段过渡",
+      "stage_analysis": {
+        "stage_1": {
+          "trigger": "等待人形机器人C端爆款",
+          "current_progress": "特斯拉Optimus等在测试阶段",
+          "focus": "技术可行性验证"
+        },
+        "stage_2": {
+          "signal": "巨头开始量产布局",
+          "infrastructure": ["减速器", "伺服电机", "控制器"],
+          "A_share_play": ["绿的谐波", "汇川技术", "埃斯顿"]
+        },
+        "stage_3": {
+          "signal": "量产、成本下降",
+          "key_links": ["核心零部件", "系统集成"],
+          "A_share_play": ["三花智控", "拓普集团"]
+        },
+        "stage_4": {
+          "signal": "大规模应用、供需缺口",
+          "supply_demand_gaps": ["特定场景机器人", "零部件产能"],
+          "timing": "预计2027年以后"
+        }
+      },
+      "key_metrics": {
+        "daily": ["机器人概念股涨跌"],
+        "weekly": ["机器人产量", "企业订单"],
+        "monthly": ["工业机器人装机量", "出口数据"],
+        "quarterly": ["企业财报", "研发进展"]
+      },
+      "leading_stocks": {
+        "global": ["特斯拉", "波士顿动力"],
+        "A_share": ["绿的谐波", "汇川技术", "埃斯顿", "三花智控"]
+      }
+    },
+
+    {
+      "sector_name": "通信",
+      "sub_sectors": ["运营商", "主设备商", "光通信", "物联网"],
+      "characteristics": {
+        "cycle_length": "3-5年（跟5G/6G周期）",
+        "volatility": "中低",
+        "key_risks": ["资本开支放缓", "地缘政治", "技术迭代"],
+        "special_note": "基建属性强，政策驱动明显"
+      },
+      "current_stage": "5G应用期，6G等待期",
+      "stage_analysis": {
+        "stage_1": {
+          "trigger": "6G标准确定或重大技术突破",
+          "current_status": "尚在研发阶段"
+        },
+        "stage_2": {
+          "signal": "运营商资本开支增加",
+          "infrastructure": ["基站建设", "光纤网络", "核心网"],
+          "A_share_play": ["中兴通讯", "烽火通信"]
+        },
+        "stage_3": {
+          "signal": "网络覆盖完成",
+          "key_links": ["光模块", "小基站", "天线"],
+          "A_share_play": ["中际旭创", "光迅科技"]
+        },
+        "stage_4": {
+          "signal": "应用爆发",
+          "supply_demand_gaps": ["物联网模组", "边缘计算"],
+          "A_share_play": ["移远通信", "广和通"]
+        }
+      },
+      "leading_stocks": {
+        "A_share": ["中国移动", "中国电信", "中兴通讯", "中际旭创"]
+      }
+    }
+  ],
+
+  "risk_control": {
+    "position_limits": {
+      "单一赛道": "不超过30%",
+      "单一股票": "不超过15%",
+      "高波动赛道（AI、机器人）": "单股不超过10%"
+    },
+    "stop_loss_conditions": [
+      "产业趋势证伪（爆款遇冷、巨头退出）",
+      "四阶段判断错误（跌回前一个阶段）",
+      "估值透支超过5年",
+      "竞争格局急剧恶化"
+    ],
+    "rebalance_frequency": "季度复盘四阶段判断"
+  }
+}

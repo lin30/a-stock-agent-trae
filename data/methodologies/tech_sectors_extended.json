@@ -1,0 +1,921 @@
+{
+  "update_time": "2025-01-15",
+  "source": "科技投资方法论+十五五规划",
+  "sectors": {
+    "future_industries": {
+      "description": "十五五未来产业，处于0-1阶段前夜",
+      "sectors": [
+        {
+          "id": "fusion_energy",
+          "name": "核聚变能源",
+          "current_stage": "0-1前夜",
+          "stage_position": "第一阶段之前",
+          "n_shaped_position": "A点之前",
+          "ceiling_narrative": "人类终极能源，天花板无限大（万亿级市场）",
+          "key_events": {
+            "breakthrough": [
+              "ITER点火成功",
+              "民营公司实现净能量增益",
+              "商业化示范堆投运"
+            ],
+            "signals": [
+              "国家级路线图发布",
+              "巨头资本开支启动",
+              "首个C端产品原型"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "Commonwealth Fusion Systems",
+              "Helion Energy",
+              "TAE Technologies"
+            ],
+            "china": [
+              "能量奇点",
+              "环聚科技",
+              "中核集团（科研）"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "0%",
+            "time_to_commercialization": "10-15年",
+            "investment_advice": "观察为主，等待突破信号"
+          },
+          "valuation_method": "无法估值，纯主题投资",
+          "risk_level": "极高",
+          "action": "关注技术进展，暂不配置"
+        },
+        {
+          "id": "bci",
+          "name": "脑机接口",
+          "current_stage": "0-1突破期",
+          "stage_position": "第一阶段",
+          "n_shaped_position": "A点附近",
+          "ceiling_narrative": "人机融合终极形态，医疗+消费双赛道（千亿级市场）",
+          "key_events": {
+            "breakthrough": [
+              "Neuralink人体试验成功（2024）",
+              "国内首例植入（2024）",
+              "FDA批准商用"
+            ],
+            "signals": [
+              "医疗场景大规模应用",
+              "消费级产品发布",
+              "巨头入局（苹果/Meta）"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "Neuralink",
+              "Synchron",
+              "Blackrock Neurotech"
+            ],
+            "china": [
+              "脑虎科技",
+              "博睿康科技",
+              "诚益通"
+            ],
+            "a_shares": [
+              "创新医疗",
+              "汤姆猫",
+              "三博脑科"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "<0.01%",
+            "time_to_commercialization": "5-10年",
+            "investment_advice": "小仓位配置主题标的，等待爆款"
+          },
+          "valuation_method": "PS估值，主题驱动",
+          "risk_level": "高",
+          "action": "配置巨头相关（如Neuralink供应链）"
+        },
+        {
+          "id": "commercial_spaceflight",
+          "name": "商业航天",
+          "current_stage": "0-1突破期",
+          "stage_position": "第一阶段",
+          "n_shaped_position": "A点附近",
+          "ceiling_narrative": "太空经济，卫星互联网+太空旅游（万亿级市场）",
+          "key_events": {
+            "breakthrough": [
+              "SpaceX Starship成熟",
+              "卫星互联网组网",
+              "中国星链发布"
+            ],
+            "signals": [
+              "发射成本降至$100/kg以下",
+              "民营火箭常态化发射",
+              "低轨卫星万颗规模"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "SpaceX",
+              "Rocket Lab",
+              "Virgin Galactic"
+            ],
+            "china": [
+              "蓝箭航天",
+              "银河航天",
+              "长光卫星"
+            ],
+            "a_shares": [
+              "海格通信",
+              "七一二",
+              "铖昌科技",
+              "航天电子"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "<1%",
+            "time_to_commercialization": "3-5年",
+            "investment_advice": "配置基础设施（卫星制造、地面设备）"
+          },
+          "valuation_method": "PS估值，关注订单",
+          "risk_level": "中高",
+          "action": "配置卫星通信、军工电子"
+        },
+        {
+          "id": "quantum_computing",
+          "name": "量子计算",
+          "current_stage": "0-1前夜",
+          "stage_position": "第一阶段之前",
+          "n_shaped_position": "A点之前",
+          "ceiling_narrative": "算力革命，特定领域指数级加速（万亿级市场）",
+          "key_events": {
+            "breakthrough": [
+              "量子纠错突破",
+              "实用化量子优势",
+              "商业云服务上线"
+            ],
+            "signals": [
+              "量子比特数超10万",
+              "制药/金融领域应用",
+              "国家队大规模投资"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "IBM Quantum",
+              "Google Sycamore",
+              "IonQ"
+            ],
+            "china": [
+              "本源量子",
+              "国盾量子",
+              "光格科技"
+            ],
+            "a_shares": [
+              "国盾量子",
+              "科大国创",
+              "神州信息"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "0%",
+            "time_to_commercialization": "10-15年",
+            "investment_advice": "观察为主，关注国家战略"
+          },
+          "valuation_method": "无法估值，纯概念投资",
+          "risk_level": "极高",
+          "action": "暂不配置，关注国家政策"
+        }
+      ]
+    },
+    "existing_tracks": {
+      "description": "已有赛道，需要判断所处阶段",
+      "sectors": [
+        {
+          "id": "photovoltaic",
+          "name": "光伏",
+          "current_stage": "1-100成熟期",
+          "stage_position": "第四阶段",
+          "n_shaped_position": "D点附近",
+          "ceiling_narrative": "能源革命主力，天花板明确（渗透率50%+）",
+          "key_events": {
+            "history": [
+              "2020: 渗透率突破5%（C点）",
+              "2021: 估值巅峰，PE透支3年+",
+              "2022-2024: 产能过剩，价格战"
+            ],
+            "current": [
+              "产能持续出清",
+              "价格接近成本线",
+              "新技术分化（HJT/钙钛矿）"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "隆基绿能",
+              "通威股份",
+              "晶澳科技",
+              "天合光能"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "35%（2024）",
+            "global_capacity": "600GW+",
+            "price_decline": "组件价格<1元/W",
+            "industry_status": "产能过剩，盈利承压"
+          },
+          "valuation_method": "PE 8-15倍，PB 1-2倍",
+          "risk_level": "中",
+          "action": "等待出清，关注新技术（钙钛矿）"
+        },
+        {
+          "id": "solid_state_battery",
+          "name": "固态电池",
+          "current_stage": "0-1到1-100过渡",
+          "stage_position": "第二阶段到第三阶段",
+          "n_shaped_position": "B-C到C点",
+          "ceiling_narrative": "电池技术革命，安全+能量密度双提升（万亿级市场）",
+          "key_events": {
+            "history": [
+              "2020: 概念提出",
+              "2022: 半固态量产装车",
+              "2024: 半固态规模化应用"
+            ],
+            "signals": [
+              "全固态量产装车",
+              "成本降至液态锂电池2倍以内",
+              "车企大规模采购"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "宁德时代",
+              "比亚迪",
+              "清陶能源",
+              "卫蓝新能源"
+            ],
+            "overseas": [
+              "丰田（2027量产）",
+              "QuantumScape",
+              "Solid Power"
+            ],
+            "a_shares_related": [
+              "恩捷股份",
+              "当升科技",
+              "赣锋锂业",
+              "璞泰来"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "<1%（半固态）",
+            "time_to_mass_production": "2-3年",
+            "current_status": "半固态已量产，全固态试验阶段"
+          },
+          "valuation_method": "PEG估值，关注技术突破",
+          "risk_level": "中高",
+          "action": "配置材料端（电解质、正极）"
+        },
+        {
+          "id": "energy_storage",
+          "name": "储能",
+          "current_stage": "1-100成长期",
+          "stage_position": "第三阶段到第四阶段",
+          "n_shaped_position": "C-D阶段",
+          "ceiling_narrative": "新能源标配，天花板明确（与新能源车相当）",
+          "key_events": {
+            "history": [
+              "2020: 户用储能起步",
+              "2022: 大储爆发，欧洲户储火爆",
+              "2023: 价格战开始"
+            ],
+            "current": [
+              "中国市场启动",
+              "海外去库存",
+              "盈利分化"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "宁德时代",
+              "比亚迪",
+              "阳光电源",
+              "派能科技",
+              "固德威"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "10%（2024）",
+            "cagr": "30%+",
+            "industry_status": "增速放缓，竞争加剧"
+          },
+          "valuation_method": "PEG 1-2倍，PE 15-25倍",
+          "risk_level": "中",
+          "action": "精选龙头，等待C点确认"
+        },
+        {
+          "id": "wind_power",
+          "name": "风电",
+          "current_stage": "1-100成熟期",
+          "stage_position": "第四阶段",
+          "n_shaped_position": "D点附近",
+          "ceiling_narrative": "清洁能源主力，天花板明确",
+          "key_events": {
+            "history": [
+              "2020: 抢装潮（C点）",
+              "2021-2023: 平价时代，价格战"
+            ],
+            "current": [
+              "海上风电成长",
+              "分散式风电",
+              "海外需求"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "金风科技",
+              "明阳智能",
+              "运达股份",
+              "天顺风能"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "15%（2024）",
+            "industry_status": "陆风饱和，海风成长"
+          },
+          "valuation_method": "PE 10-20倍",
+          "risk_level": "中低",
+          "action": "关注海上风电、出海机会"
+        },
+        {
+          "id": "robotics",
+          "name": "机器人",
+          "current_stage": "0-1突破期",
+          "stage_position": "第一阶段到第二阶段",
+          "n_shaped_position": "A-B阶段",
+          "ceiling_narrative": "人形机器人+工业机器人，天花板高（万亿级市场）",
+          "key_events": {
+            "history": [
+              "2023: 人形机器人概念爆发",
+              "Tesla Optimus发布"
+            ],
+            "signals": [
+              "C端爆款产品",
+              "成本降至2万美元以内",
+              "巨大量产订单"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "Tesla",
+              "Boston Dynamics",
+              "Figure AI"
+            ],
+            "china": [
+              "优必选",
+              "傅利叶智能",
+              "小米CyberOne"
+            ],
+            "a_shares": [
+              "三花智控",
+              "拓普集团",
+              "绿的谐波",
+              "双环传动"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "工业机器人3%，人形机器人0%",
+            "cagr": "20%+",
+            "current_status": "工业机器人成熟，人形机器人0-1"
+          },
+          "valuation_method": "PS/PEG估值，等待爆款",
+          "risk_level": "高",
+          "action": "配置核心零部件（减速器、伺服）"
+        },
+        {
+          "id": "semiconductor_equipment",
+          "name": "半导体设备",
+          "current_stage": "1-100成长期",
+          "stage_position": "第三阶段",
+          "n_shaped_position": "C-D阶段",
+          "ceiling_narrative": "国产替代+AI需求，天花板明确",
+          "key_events": {
+            "history": [
+              "2019: 国产替代启动",
+              "2022: 设备补贴",
+              "2023: AI需求爆发"
+            ],
+            "current": [
+              "先进制程突破",
+              "存储扩产",
+              "订单饱满"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "北方华创",
+              "中微公司",
+              "拓荆科技",
+              "华海清科",
+              "芯源微"
+            ]
+          },
+          "key_metrics": {
+            "domestic_substitution": "25%（2024）",
+            "target": "50%+",
+            "industry_status": "订单饱满，估值高位"
+          },
+          "valuation_method": "PEG 1.5-2.5倍，PE 30-50倍",
+          "risk_level": "中",
+          "action": "国产替代逻辑兑现，关注估值"
+        },
+        {
+          "id": "low_altitude_economy",
+          "name": "低空经济",
+          "current_stage": "0-1到1-100过渡",
+          "stage_position": "第二阶段",
+          "n_shaped_position": "B-C阶段",
+          "ceiling_narrative": "新交通方式，物流+旅游双赛道（万亿级市场）",
+          "key_events": {
+            "history": [
+              "2023: 概念提出",
+              "2024: 政策密集出台",
+              "2024: eVTOL取证进展"
+            ],
+            "signals": [
+              "首批商业化航线开通",
+              "成本降至直升机50%以下",
+              "城市空管开放"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "亿航智能",
+              "峰飞航空",
+              "小鹏汇天"
+            ],
+            "a_shares_related": [
+              "万丰奥威",
+              "中信海直",
+              "卧龙电驱"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "0%",
+            "time_to_commercialization": "3-5年",
+            "current_status": "示范运营阶段"
+          },
+          "valuation_method": "PS估值，政策驱动",
+          "risk_level": "高",
+          "action": "等待商业化落地"
+        },
+        {
+          "id": "innovative_drug",
+          "name": "创新药",
+          "current_stage": "1-100成长期",
+          "stage_position": "第三阶段",
+          "n_shaped_position": "C-D阶段",
+          "ceiling_narrative": "政策支持+人口老龄化，长期需求确定（万亿级市场）",
+          "key_events": {
+            "history": [
+              "2015: 政策支持，创新药加速审评",
+              "2018: 港股18A上市潮",
+              "2021: CXO受到美国制裁"
+            ],
+            "current": [
+              "国产创新药陆续获批",
+              "PD-1/PD-L1竞争激烈",
+              "出海成为新增长点"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "百济神州",
+              "恒瑞医药",
+              "信达生物",
+              "君实生物"
+            ]
+          },
+          "key_metrics": {
+            "penetration_rate": "创新药占比逐步提升",
+            "policy_support": "医保谈判常态化",
+            "industry_status": "分化加剧，头部集中"
+          },
+          "valuation_method": "PEG 1-2倍，管线DCF估值",
+          "risk_level": "中高",
+          "action": "精选头部，关注出海进展"
+        },
+        {
+          "id": "cxo",
+          "name": "CXO（医药外包）",
+          "current_stage": "第四阶段",
+          "stage_position": "第四阶段",
+          "n_shaped_position": "D点附近",
+          "ceiling_narrative": "全球产业链转移，但面临地缘政治风险",
+          "key_events": {
+            "history": [
+              "2019-2021: 行业高景气",
+              "2022: 美国制裁法案",
+              "2023-2024: 产能过剩，价格战"
+            ],
+            "current": [
+              "海外订单恢复缓慢",
+              "头部企业寻求转型",
+              "国内CDMO业务增长"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "药明康德",
+              "凯莱英",
+              "泰格医药",
+              "康龙化成"
+            ]
+          },
+          "key_metrics": {
+            "industry_status": "产能过剩，价格承压",
+            "overseas_risk": "地缘政治风险仍存",
+            "domestic_opportunity": "国内CDMO需求增长"
+          },
+          "valuation_method": "PE 15-25倍",
+          "risk_level": "中",
+          "action": "等待出清，关注转型进展"
+        },
+        {
+          "id": "medical_device",
+          "name": "医疗器械",
+          "current_stage": "1-100成长期",
+          "stage_position": "1-100成长期（重仓期/C点）",
+          "n_shaped_position": "C点附近",
+          "ceiling_narrative": "国产替代+出口双驱动",
+          "key_events": {
+            "history": [
+              "2020: 疫情拉动需求",
+              "2022: 集采降价",
+              "2023: 出口加速"
+            ],
+            "current": [
+              "高端设备国产替代",
+              "海外市场拓展",
+              "集采影响减弱"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "迈瑞医疗",
+              "联影医疗",
+              "开立医疗",
+              "澳华内镜"
+            ]
+          },
+          "key_metrics": {
+            "domestic_substitution": "高端设备国产率30%+",
+            "export_growth": "海外市场高增长",
+            "industry_status": "结构性机会"
+          },
+          "valuation_method": "PEG 1-2倍",
+          "risk_level": "中",
+          "action": "关注高端设备国产替代"
+        },
+        {
+          "id": "autonomous_driving",
+          "name": "智能驾驶",
+          "current_stage": "0-1到1-100过渡",
+          "stage_position": "第二阶段到第三阶段",
+          "n_shaped_position": "B-C阶段",
+          "ceiling_narrative": "L3商业化推进中，智驾芯片渗透率提升",
+          "key_events": {
+            "history": [
+              "2020: Tesla FSD beta",
+              "2022: 城市NOA落地",
+              "2023: L3法规突破"
+            ],
+            "signals": [
+              "L3规模化量产",
+              "城市NOA普及",
+              "智驾芯片自研"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "德赛西威",
+              "华阳集团",
+              "经纬恒润",
+              "均胜电子"
+            ],
+            "overseas": [
+              "Nvidia",
+              "Mobileye",
+              "Tesla"
+            ]
+          },
+          "key_metrics": {
+            "l3_penetration": "L3智驾渗透率<5%",
+            "time_to_mass_adoption": "3-5年",
+            "current_status": "NOA快速普及"
+          },
+          "valuation_method": "PS估值，关注量产节奏",
+          "risk_level": "中高",
+          "action": "关注域控制器和传感器"
+        },
+        {
+          "id": "lidar",
+          "name": "激光雷达",
+          "current_stage": "0-1到1-100过渡（验证期）",
+          "stage_position": "0-1到1-100过渡（验证期）",
+          "n_shaped_position": "B-C到C点",
+          "ceiling_narrative": "成本下降，规模化在即",
+          "key_events": {
+            "history": [
+              "2020: 机械式为主",
+              "2022: 半固态量产",
+              "2023: 成本大幅下降"
+            ],
+            "signals": [
+              "成本降至$500以下",
+              "车载量产规模化",
+              "机器人应用拓展"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "速腾聚创",
+              "禾赛科技",
+              "图达通",
+              "镭神智能"
+            ],
+            "overseas": [
+              "Velodyne",
+              "Luminar",
+              "Innoviz"
+            ]
+          },
+          "key_metrics": {
+            "cost_decline": "成本从$1000降至$500",
+            "penetration_rate": "L3+车型渗透率提升",
+            "industry_status": "国产替代加速"
+          },
+          "valuation_method": "PS估值，关注成本曲线",
+          "risk_level": "中高",
+          "action": "成本曲线拐点关注"
+        },
+        {
+          "id": "edge_ai",
+          "name": "端侧AI",
+          "current_stage": "第一阶段到第二阶段",
+          "stage_position": "第一阶段到第二阶段",
+          "n_shaped_position": "A-B阶段",
+          "ceiling_narrative": "算力下沉，手机/AIoT端侧大模型",
+          "key_events": {
+            "history": [
+              "2023: NPU成为手机标配",
+              "2023: AI PC推出",
+              "2024: 端侧大模型兴起"
+            ],
+            "signals": [
+              "7nm NPU成熟",
+              "端侧SLM普及",
+              "AIoT设备爆发"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "瑞芯微",
+              "全志科技",
+              "中科蓝讯",
+              "乐鑫科技"
+            ],
+            "overseas": [
+              "Qualcomm",
+              "Apple",
+              "Intel"
+            ]
+          },
+          "key_metrics": {
+            "npu_penetration": "手机NPU渗透率50%+",
+            "edge_llm": "端侧大模型7B以下",
+            "industry_status": "硬件先行，应用跟进"
+          },
+          "valuation_method": "PS估值，关注出货量",
+          "risk_level": "中",
+          "action": "关注NPU和AIoT芯片"
+        },
+        {
+          "id": "aiot",
+          "name": "AIoT",
+          "current_stage": "第二阶段",
+          "stage_position": "第二阶段",
+          "n_shaped_position": "A-B阶段",
+          "ceiling_narrative": "万物互联+智能化",
+          "key_events": {
+            "history": [
+              "2020: 5G+AIoT概念",
+              "2022: Matter协议发布",
+              "2023: 大模型赋能AIoT"
+            ],
+            "signals": [
+              "智能家居普及",
+              "工业物联网落地",
+              "大模型+传感器融合"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "涂鸦智能",
+              "萤石网络",
+              "小米IoT",
+              "海尔智家"
+            ]
+          },
+          "key_metrics": {
+            "smart_home_penetration": "智能家居渗透率20%+",
+            "industry_status": "场景碎片化，平台化整合"
+          },
+          "valuation_method": "PS估值，关注用户规模",
+          "risk_level": "中",
+          "action": "关注平台型企业"
+        },
+        {
+          "id": "hbm",
+          "name": "HBM（高带宽内存）",
+          "current_stage": "1-100成长期",
+          "stage_position": "1-100成长期（重仓期/C点）",
+          "n_shaped_position": "B-C到C点",
+          "ceiling_narrative": "AI需求驱动，供不应求",
+          "key_events": {
+            "history": [
+              "2022: HBM2e量产",
+              "2023: HBM3研发",
+              "2024: HBM3e量产"
+            ],
+            "signals": [
+              "HBM4研发",
+              "产能扩张",
+              "国产化突破"
+            ]
+          },
+          "leading_stocks": {
+            "overseas": [
+              "SK Hynix",
+              "Samsung",
+              "Micron"
+            ],
+            "china": [
+              "长鑫存储",
+              "通富微电",
+              "太极实业"
+            ],
+            "a_shares": [
+              "通富微电",
+              "太极实业",
+              "深科技",
+              "华海清科",
+              "赛腾股份",
+              "香农芯创",
+              "联瑞新材",
+              "雅克科技",
+              "壹石通"
+            ]
+          },
+          "key_metrics": {
+            "supply_demand": "严重供不应求",
+            "domestic_progress": "国产化起步",
+            "price_premium": "价格远高于DDR"
+          },
+          "valuation_method": "PS估值，关注产能释放",
+          "risk_level": "中高",
+          "action": "关注封测和设备端"
+        },
+        {
+          "id": "advanced_packaging",
+          "name": "先进封装",
+          "current_stage": "1-100成长期",
+          "stage_position": "1-100成长期（重仓期/C点）",
+          "n_shaped_position": "B-C到C点",
+          "ceiling_narrative": "CoWoS产能扩张，AI需求驱动",
+          "key_events": {
+            "history": [
+              "2020: CoWoS推出",
+              "2022: 台积电扩产",
+              "2023: AI需求爆发"
+            ],
+            "signals": [
+              "CoWoS产能扩张",
+              "国产化突破",
+              "2.5D/3D封装普及"
+            ]
+          },
+          "leading_stocks": {
+            "china": [
+              "长电科技",
+              "通富微电",
+              "华天科技",
+              "晶方科技"
+            ],
+            "overseas": [
+              "TSMC",
+              "ASE",
+              "Amkor"
+            ]
+          },
+          "key_metrics": {
+            "capacity_utilization": "产能利用率90%+",
+            "domestic_substitution": "国产化率30%+",
+            "industry_status": "供不应求"
+          },
+          "valuation_method": "PS估值，关注产能释放",
+          "risk_level": "中",
+          "action": "关注封测龙头和设备"
+        }
+      ]
+    }
+  },
+  "stage_summary": {
+    "0_1_pre_stage": [
+      "核聚变能源",
+      "量子计算"
+    ],
+    "0_1_breakthrough": [
+      "脑机接口",
+      "商业航天",
+      "机器人",
+      "端侧AI",
+      "AIoT"
+    ],
+    "0_1_to_1_100": [
+      "固态电池",
+      "低空经济",
+      "智能驾驶",
+      "激光雷达"
+    ],
+    "1_100_growth": [
+      "储能",
+      "半导体设备",
+      "医疗器械",
+      "HBM（高带宽内存）",
+      "先进封装"
+    ],
+    "1_100_mature": [
+      "光伏",
+      "风电",
+      "CXO（医药外包）"
+    ],
+    "decline": []
+  },
+  "investment_strategy_by_stage": {
+    "stage_1": {
+      "stage": "0-1前夜（观察期）",
+      "strategy": "技术尚未突破，观察学习为主",
+      "position": "0%",
+      "sectors": [
+        "核聚变能源",
+        "量子计算"
+      ]
+    },
+    "stage_2": {
+      "stage": "0-1突破期（试探期）",
+      "strategy": "技术初步突破，爆款出现，小仓位试探",
+      "position": "5-10%",
+      "sectors": [
+        "脑机接口",
+        "商业航天",
+        "机器人",
+        "端侧AI",
+        "AIoT"
+      ]
+    },
+    "stage_3": {
+      "stage": "0-1到1-100过渡（验证期）",
+      "strategy": "商业模式验证，B-C阶段调整，中等仓位配置",
+      "position": "10-20%",
+      "sectors": [
+        "固态电池",
+        "低空经济",
+        "智能驾驶",
+        "激光雷达"
+      ]
+    },
+    "stage_4": {
+      "stage": "1-100成长期（重仓期/C点）",
+      "strategy": "C点确认，业绩释放，重仓配置核心受益股",
+      "position": "30-50%",
+      "sectors": [
+        "储能",
+        "半导体设备",
+        "医疗器械",
+        "HBM",
+        "先进封装"
+      ]
+    },
+    "stage_5": {
+      "stage": "C-D阶段（减仓期）",
+      "strategy": "业绩兑现，估值抬升，逐步减仓",
+      "position": "10-20%",
+      "sectors": [
+        "光伏",
+        "风电",
+        "CXO"
+      ]
+    },
+    "stage_6": {
+      "stage": "D点之后（回避期）",
+      "strategy": "产能过剩，估值透支，回避为主",
+      "position": "0-5%",
+      "sectors": []
+    }
+  }
+}

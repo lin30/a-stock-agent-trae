@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>科技投资框架 - A股分析Agent</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/tech.css') }}?v=7">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-brand">
+            <span class="brand-icon">⚡</span>
+            <span class="brand-text">科技投资框架</span>
+        </div>
+        <div class="nav-menu">
+            <button class="nav-item active" data-page="methodology">方法论</button>
+            <button class="nav-item" data-page="tracker">赛道跟踪</button>
+            <button class="nav-item" data-page="signals">信号监控</button>
+            <button class="nav-item" data-page="valuation">估值工具</button>
+            <button class="nav-item" data-page="cases">案例分析</button>
+            <button class="nav-item" data-page="backtest">历史回测</button>
+        </div>
+    </nav>
+
+    <!-- 主内容区 -->
+    <main class="main-content">
+        <!-- 方法论页面 -->
+        <div class="page active" id="page-methodology">
+            <!-- 核心公式 -->
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">科技投资<span class="highlight">核心公式</span></h1>
+                    <p class="hero-subtitle">道（叙事经济学）+ 术（科技投资）= 胜</p>
+                    <div class="formula-box">
+                        <div class="formula-main">投资收益 = 天花板高度 × 折现率弹性 × 阶段匹配度</div>
+                        <div class="formula-sub">
+                            <span class="formula-part">道：PE = f(天花板m, 折现率r)</span>
+                            <span class="formula-divider">|</span>
+                            <span class="formula-part">术：四阶段 × N字型 × C点重仓</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 道：叙事经济学 -->
+            <section class="method-section">
+                <h2 class="section-title">📖 道：叙事经济学</h2>
+                <div class="narrative-grid">
+                    <div class="narrative-card">
+                        <h3>核心公式</h3>
+                        <div class="formula-display">PE = f(天花板高度m, 折现率r)</div>
+                        <p class="formula-note">增速预期只是拟合工具，不是估值第一性原理</p>
+                    </div>
+                    <div class="narrative-card">
+                        <h3>三大问题</h3>
+                        <ul class="question-list">
+                            <li>❓ 天花板有多高？（空间大小）</li>
+                            <li>❓ 折现率是多少？（风险偏好）</li>
+                            <li>❓ 叙事可信吗？（逻辑闭环）</li>
+                        </ul>
+                    </div>
+                    <div class="narrative-card">
+                        <h3>核心理念</h3>
+                        <p class="core-belief">"只要相信，无惧遥远"</p>
+                        <p class="belief-note">1/n和n对冲，多久到达天花板不重要</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 术：科技投资 -->
+            <section class="method-section">
+                <h2 class="section-title">⚔️ 术：科技投资方法论</h2>
+
+                <!-- N字型定价 -->
+                <div class="n-shaped-chart">
+                    <svg viewBox="0 0 800 300" class="n-chart-svg">
+                        <line x1="50" y1="250" x2="750" y2="250" stroke="#4a5568" stroke-width="2"/>
+                        <line x1="50" y1="50" x2="50" y2="250" stroke="#4a5568" stroke-width="2"/>
+                        <path d="M 100 200 L 250 80 L 400 180 L 650 60" fill="none" stroke="#00d4ff" stroke-width="4" class="n-curve"/>
+                        <circle cx="100" cy="200" r="12" fill="#48bb78" class="point point-a"/>
+                        <circle cx="250" cy="80" r="12" fill="#f6ad55" class="point point-b"/>
+                        <circle cx="400" cy="180" r="16" fill="#fc8181" class="point point-c pulse"/>
+                        <circle cx="650" cy="60" r="12" fill="#805ad5" class="point point-d"/>
+                        <text x="100" y="235" fill="#a0aec0" text-anchor="middle">A</text>
+                        <text x="250" y="65" fill="#a0aec0" text-anchor="middle">B</text>
+                        <text x="400" y="215" fill="#fc8181" text-anchor="middle" font-weight="bold">C</text>
+                        <text x="650" y="45" fill="#a0aec0" text-anchor="middle">D</text>
+                        <text x="175" y="270" fill="#718096" text-anchor="middle" font-size="12">0-1 拔估值</text>
+                        <text x="325" y="270" fill="#fc8181" text-anchor="middle" font-size="12" font-weight="bold">杀估值</text>
+                        <text x="525" y="270" fill="#48bb78" text-anchor="middle" font-size="12">戴维斯双击</text>
+                    </svg>
+                </div>
+
+                <!-- 四阶段 -->
+                <div class="four-stages-grid">
+                    <div class="stage-card stage-1">
+                        <div class="stage-number">1</div>
+                        <h3>巨头阶段</h3>
+                        <p>爆款出现，配置产业巨头</p>
+                        <div class="stage-example">ChatGPT → 微软、英伟达</div>
+                    </div>
+                    <div class="stage-card stage-2">
+                        <div class="stage-number">2</div>
+                        <h3>基础设施</h3>
+                        <p>巨头资本开支，配置基础设施</p>
+                        <div class="stage-example">AI算力 → 中际旭创</div>
+                    </div>
+                    <div class="stage-card stage-3">
+                        <div class="stage-number">3</div>
+                        <h3>产业链关键环节</h3>
+                        <p>产业链形成，配置关键环节</p>
+                        <div class="stage-example">AI芯片 → 海光信息</div>
+                    </div>
+                    <div class="stage-card stage-4">
+                        <div class="stage-number">4</div>
+                        <h3>供需缺口</h3>
+                        <p>1-100过程，配置供需缺口</p>
+                        <div class="stage-example">锂矿、汽车电子</div>
+                    </div>
+                </div>
+
+                <!-- C点检查清单 -->
+                <div class="c-point-checklist">
+                    <h3>⭐ C点重仓检查清单</h3>
+                    <div class="checklist-grid">
+                        <div class="checklist-item">
+                            <input type="checkbox" id="c1">
+                            <label for="c1">天花板高度明确（有测算、有逻辑）</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="c2">
+                            <label for="c2">业绩开始兑现（订单、产能、增速）</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="c3">
+                            <label for="c3">折现率下降（风险偏好提升）</label>
+                        </div>
+                        <div class="checklist-item">
+                            <input type="checkbox" id="c4">
+                            <label for="c4">四阶段定位清晰（知道在哪个阶段）</label>
+                        </div>
+                    </div>
+                    <div class="c-point-notice">
+                        <strong>胜负手：</strong>满足3项以上，C点确认，敢于重仓30-50%
+                    </div>
+                </div>
+            </section>
+
+            <!-- 道术结合 -->
+            <section class="method-section">
+                <h2 class="section-title">🎯 道术结合：分阶段策略</h2>
+                <div class="integration-cards">
+                    <div class="integration-card a-b">
+                        <h4>A-B阶段（拔估值）</h4>
+                        <div class="dao-shu-split">
+                            <div class="dao-side">
+                                <strong>道</strong>
+                                <p>叙事形成期，评估天花板高度</p>
+                            </div>
+                            <div class="shu-side">
+                                <strong>术</strong>
+                                <p>爆款出现，配置巨头</p>
+                            </div>
+                        </div>
+                        <div class="combined-action">
+                            <strong>行动：</strong>小仓位试水（10-20%），验证叙事
+                        </div>
+                    </div>
+
+                    <div class="integration-card b-c">
+                        <h4>B-C阶段（杀估值）</h4>
+                        <div class="dao-shu-split">
+                            <div class="dao-side">
+                                <strong>道</strong>
+                                <p>叙事验证期，判断是否证伪</p>
+                            </div>
+                            <div class="shu-side">
+                                <strong>术</strong>
+                                <p>估值回调，坚守核心舱</p>
+                            </div>
+                        </div>
+                        <div class="combined-action">
+                            <strong>行动：</strong>坚守或小幅加仓，等待C点
+                        </div>
+                    </div>
+
+                    <div class="integration-card c-point highlight">
+                        <h4>⭐ C点（关键点）</h4>
+                        <div class="dao-shu-split">
+                            <div class="dao-side">
+                                <strong>道</strong>
+                                <p>天花板明确，折现率下降</p>
+                            </div>
+                            <div class="shu-side">
+                                <strong>术</strong>
+                                <p>业绩释放，敢于重仓</p>
+                            </div>
+                        </div>
+                        <div class="combined-action highlight">
+                            <strong>行动：</strong>大幅加仓（30-50%），重仓核心受益
+                        </div>
+                    </div>
+
+                    <div class="integration-card c-d">
+                        <h4>C-D阶段（戴维斯双击）</h4>
+                        <div class="dao-shu-split">
+                            <div class="dao-side">
+                                <strong>道</strong>
+                                <p>叙事普及期，天花板定价</p>
+                            </div>
+                            <div class="shu-side">
+                                <strong>术</strong>
+                                <p>业绩兑现，寻找卖点</p>
+                            </div>
+                        </div>
+                        <div class="combined-action">
+                            <strong>行动：</strong>逐步减仓，PE透支3年+卖出
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 赛道跟踪页面 -->
+        <div class="page" id="page-tracker">
+            <section class="hero-section tracker-hero">
+                <div class="hero-content">
+                    <h1 class="hero-title">科技赛道<span class="highlight">实时跟踪</span></h1>
+                    <p class="hero-subtitle">未来产业+旧赛道，全生命周期覆盖</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value" id="total-sectors">21</div>
+                            <div class="stat-label">跟踪赛道</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">8</div>
+                            <div class="stat-label">未来产业</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">13</div>
+                            <div class="stat-label">已有赛道</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tracker-summary">
+                <h2 class="section-title">赛道阶段汇总</h2>
+                <div class="summary-cards" id="stage-summary">
+                    <div class="summary-card loading">加载中...</div>
+                </div>
+            </section>
+
+            <section class="strategy-section">
+                <h2 class="section-title">分阶段投资策略 <span style="font-size: 0.7em; color: var(--text-muted); font-weight: normal;">(点击卡片查看该阶段赛道详情)</span></h2>
+                <div class="strategy-cards" id="strategy-cards">
+                    <div class="strategy-card loading">加载中...</div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 估值工具页面 -->
+        <div class="page" id="page-valuation">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">科技股<span class="highlight">估值工具</span></h1>
+                    <p class="hero-subtitle">根据发展阶段选择合适的估值方法</p>
+                </div>
+            </section>
+
+            <section class="valuation-calculator">
+                <h2 class="section-title">估值计算器</h2>
+                <div class="calculator-form">
+                    <div class="form-group">
+                        <label>发展阶段</label>
+                        <select id="devStage" onchange="calculateValuation()">
+                            <option value="0-1-early">0-1早期（无盈利）</option>
+                            <option value="0-1-late">0-1后期（有收入）</option>
+                            <option value="1-100-early">1-100早期（高增长）</option>
+                            <option value="1-100-middle">1-100中期（增长放缓）</option>
+                            <option value="mature">成熟期</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>市值（亿元）</label>
+                            <input type="number" id="marketCap" placeholder="例如：1000" onchange="calculateValuation()">
+                        </div>
+                        <div class="form-group">
+                            <label>收入（亿元）</label>
+                            <input type="number" id="revenue" placeholder="例如：50" onchange="calculateValuation()">
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>净利润（亿元）</label>
+                            <input type="number" id="profit" placeholder="例如：10" onchange="calculateValuation()">
+                        </div>
+                        <div class="form-group">
+                            <label>增速（%）</label>
+                            <input type="number" id="growth" placeholder="例如：50" onchange="calculateValuation()">
+                        </div>
+                    </div>
+                    <button onclick="calculateValuation()" class="calc-btn">计算估值</button>
+                </div>
+
+                <div id="valuationResult" class="valuation-result" style="display:none;">
+                    <h3>估值结果</h3>
+                    <div class="result-metrics" id="resultMetrics"></div>
+                    <div class="result-advice" id="resultAdvice"></div>
+                </div>
+            </section>
+
+            <section class="valuation-guide">
+                <h2 class="section-title">估值方法指南</h2>
+                <div class="guide-cards">
+                    <div class="guide-card">
+                        <h4>0-1早期</h4>
+                        <p><strong>方法：</strong>PS估值，EV/Revenue</p>
+                        <p><strong>合理区间：</strong>PS 5-20x</p>
+                        <p><strong>关注：</strong>技术突破、用户增长</p>
+                    </div>
+                    <div class="guide-card">
+                        <h4>0-1后期</h4>
+                        <p><strong>方法：</strong>PS，PSG（增速修正）</p>
+                        <p><strong>合理区间：</strong>PSG < 1</p>
+                        <p><strong>关注：</strong>收入质量、盈利路径</p>
+                    </div>
+                    <div class="guide-card">
+                        <h4>1-100早期</h4>
+                        <p><strong>方法：</strong>PEG估值</p>
+                        <p><strong>合理区间：</strong>PEG 0.8-1.5</p>
+                        <p><strong>关注：</strong>增速持续性</p>
+                    </div>
+                    <div class="guide-card">
+                        <h4>1-100中期</h4>
+                        <p><strong>方法：</strong>PE，PE透支年份数</p>
+                        <p><strong>合理区间：</strong>透支<3年</p>
+                        <p><strong>关注：</strong>估值消化能力</p>
+                    </div>
+                    <div class="guide-card">
+                        <h4>成熟期</h4>
+                        <p><strong>方法：</strong>PE，PB，股息率</p>
+                        <p><strong>合理区间：</strong>PE 10-20x</p>
+                        <p><strong>关注：</strong>现金流、分红</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 案例分析页面 -->
+        <div class="page" id="page-cases">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">历史案例<span class="highlight">N字型回溯</span></h1>
+                    <p class="hero-subtitle">从历史中学习C点把握规律，量化复盘关键决策点</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">6</div>
+                            <div class="stat-label">经典案例</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">5倍+</div>
+                            <div class="stat-label">平均涨幅</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">18个月</div>
+                            <div class="stat-label">C点后持仓</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="cases-timeline">
+                <h2 class="section-title">经典案例详细回顾</h2>
+                <div class="cases-grid" id="casesTimeline">
+                    <!-- 移动互联网 -->
+                    <div class="case-card expanded">
+                        <div class="case-header">
+                            <h3>移动互联网（2010-2015）</h3>
+                            <span class="case-gain success">5倍+</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2010年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点时间</span>
+                                <span class="metric-value success">2012年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">渗透率突破</span>
+                                <span class="metric-value">10%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点PE</span>
+                                <span class="metric-value">25-35x</span>
+                            </div>
+                        </div>
+                        <div class="case-chart">
+                            <svg viewBox="0 0 400 100" class="case-n-chart">
+                                <path d="M 20,80 Q 100,20 150,60 T 300,40" fill="none" stroke="var(--accent-green)" stroke-width="3"/>
+                                <circle cx="20" cy="80" r="6" fill="var(--accent-green)"><title>A点：iPhone4发布</title></circle>
+                                <text x="20" y="95" fill="var(--text-muted)" font-size="10">A</text>
+                                <circle cx="150" cy="60" r="6" fill="var(--accent-red)"><title>B点：杀估值</title></circle>
+                                <text x="150" y="75" fill="var(--text-muted)" font-size="10">B</text>
+                                <circle cx="220" cy="50" r="8" fill="var(--accent-orange)"><title>C点：业绩释放</title></circle>
+                                <text x="220" y="35" fill="var(--accent-orange)" font-size="12" font-weight="bold">C</text>
+                            </svg>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>iPhone 4发布，智能手机爆发，4G网络普及</p>
+                            <p><strong>关键数据：</strong>渗透率从2010年5% → 2012年10% → 2014年40%</p>
+                            <p><strong>核心教训：</strong>0-1拔估值（2010-2011，PE 80x+）后，等待业绩释放再重仓（2012-2014，PE 30x）</p>
+                            <p><strong>龙头股涨幅：</strong>歌尔股份(+300%)、立讯精密(+500%)、信维通信(+400%)</p>
+                        </div>
+                    </div>
+
+                    <!-- 新能源车 -->
+                    <div class="case-card expanded">
+                        <div class="case-header">
+                            <h3>新能源车（2019-2021）</h3>
+                            <span class="case-gain success">10倍+</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2019年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点时间</span>
+                                <span class="metric-value success">2020年中</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">渗透率突破</span>
+                                <span class="metric-value">5%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点PE</span>
+                                <span class="metric-value">30-50x</span>
+                            </div>
+                        </div>
+                        <div class="case-chart">
+                            <svg viewBox="0 0 400 100" class="case-n-chart">
+                                <path d="M 20,70 Q 80,30 120,50 T 300,20" fill="none" stroke="var(--accent-green)" stroke-width="3"/>
+                                <circle cx="20" cy="70" r="6" fill="var(--accent-green)"/>
+                                <text x="20" y="85" fill="var(--text-muted)" font-size="10">A</text>
+                                <circle cx="120" cy="50" r="6" fill="var(--accent-red)"/>
+                                <text x="120" y="65" fill="var(--text-muted)" font-size="10">B</text>
+                                <circle cx="200" cy="35" r="8" fill="var(--accent-orange)"/>
+                                <text x="200" y="20" fill="var(--accent-orange)" font-size="12" font-weight="bold">C</text>
+                            </svg>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>特斯拉Model 3量产，上海超级工厂投产，国产化加速</p>
+                            <p><strong>关键数据：</strong>渗透率从2019年3% → 2020年5% → 2021年15%+；中国销量从120万辆→300万辆→600万辆</p>
+                            <p><strong>核心教训：</strong>天花板明确（燃油车替代空间大）+折现率下降（2020年流动性宽松）=C点重仓时机</p>
+                            <p><strong>龙头股涨幅：</strong>宁德时代(+200%)、比亚迪(+300%)、恩捷股份(+250%)、汇川技术(+180%)</p>
+                        </div>
+                    </div>
+
+                    <!-- AI浪潮 -->
+                    <div class="case-card expanded active">
+                        <div class="case-header">
+                            <h3>AI浪潮（2023至今）</h3>
+                            <span class="case-gain">进行中</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2023年初</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">当前阶段</span>
+                                <span class="metric-value warning">C-D阶段</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">渗透率</span>
+                                <span class="metric-value">&lt;5%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">当前PE</span>
+                                <span class="metric-value">40-80x</span>
+                            </div>
+                        </div>
+                        <div class="case-chart">
+                            <svg viewBox="0 0 400 100" class="case-n-chart">
+                                <path d="M 20,80 Q 100,20 150,60 T 300,50 L 380,45" fill="none" stroke="var(--accent-blue)" stroke-width="3" stroke-dasharray="5,5"/>
+                                <circle cx="20" cy="80" r="6" fill="var(--accent-green)"/>
+                                <text x="20" y="95" fill="var(--text-muted)" font-size="10">A</text>
+                                <circle cx="150" cy="60" r="6" fill="var(--accent-red)"/>
+                                <text x="150" y="75" fill="var(--text-muted)" font-size="10">B</text>
+                                <circle cx="280" cy="50" r="8" fill="var(--accent-orange)"/>
+                                <text x="280" y="35" fill="var(--accent-orange)" font-size="12" font-weight="bold">C</text>
+                                <circle cx="380" cy="45" r="0" fill="var(--accent-purple)">
+                                    <animate attributeName="r" values="0;6;0" dur="1.5s" repeatCount="indefinite"/>
+                                </circle>
+                                <text x="375" y="60" fill="var(--text-muted)" font-size="10">当前位置</text>
+                            </svg>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>ChatGPT发布，大模型突破，AI应用爆发</p>
+                            <p><strong>关键数据：</strong>全球AI投资从2022年500亿美元→2023年1500亿美元；A100/H100芯片供不应求</p>
+                            <p><strong>当前状态：</strong>第三阶段（产业链形成），算力基础设施先行，C端应用待爆发</p>
+                            <p><strong>核心教训：</strong>第三阶段关注AI芯片和算力，等待C端应用爆款（机器人、智能驾驶）</p>
+                            <p><strong>龙头股表现：</strong>中际旭创(+150%)、海光信息(+120%)、工业富联(+80%)</p>
+                        </div>
+                    </div>
+
+                    <!-- TWS耳机 -->
+                    <div class="case-card expanded">
+                        <div class="case-header">
+                            <h3>TWS耳机（2018-2021）</h3>
+                            <span class="case-gain success">3倍+</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2018年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点时间</span>
+                                <span class="metric-value success">2019年中</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">渗透率突破</span>
+                                <span class="metric-value">15%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点PE</span>
+                                <span class="metric-value">25-40x</span>
+                            </div>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>AirPods发布，无线耳机趋势确立</p>
+                            <p><strong>关键数据：</strong>AirPods销量2017年1500万副→2019年6000万副；渗透率快速提升</p>
+                            <p><strong>核心教训：</strong>爆款后配置巨头供应链（立讯精密为AirPods核心代工厂）</p>
+                            <p><strong>龙头股涨幅：</strong>立讯精密(+200%)、歌尔股份(+180%)</p>
+                        </div>
+                    </div>
+
+                    <!-- 光ovoltaic 警示案例 -->
+                    <div class="case-card expanded warning">
+                        <div class="case-header">
+                            <h3>光伏（2020-2021）⚠️</h3>
+                            <span class="case-gain warning">-50%</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2020年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">D点时间</span>
+                                <span class="metric-value danger">2021年底</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">峰值PE</span>
+                                <span class="metric-value warning">80x+</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">透支年数</span>
+                                <span class="metric-value danger">3年+</span>
+                            </div>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>碳中和政策驱动，行业过度乐观</p>
+                            <p><strong>问题分析：</strong>2021年PE透支3年+，产能过剩预期，D点后暴跌40-60%</p>
+                            <p><strong>核心教训：</strong>共识极端化时必须卖出；估值透支3年是危险信号</p>
+                            <p><strong>当前状态：</strong>产能过剩，估值回归合理，等待出清</p>
+                            <p><strong>龙头股表现：</strong>隆基绿能(-50%)、通威股份(-45%)、阳光电源(-60%)</p>
+                        </div>
+                    </div>
+
+                    <!-- 半导体 -->
+                    <div class="case-card expanded">
+                        <div class="case-header">
+                            <h3>半导体（2019-2021）</h3>
+                            <span class="case-gain success">5倍+</span>
+                        </div>
+                        <div class="case-metrics">
+                            <div class="metric-item">
+                                <span class="metric-label">A点时间</span>
+                                <span class="metric-value">2019年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点时间</span>
+                                <span class="metric-value success">2020年</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">国产化率</span>
+                                <span class="metric-value">15%→30%</span>
+                            </div>
+                            <div class="metric-item">
+                                <span class="metric-label">C点PE</span>
+                                <span class="metric-value">40-60x</span>
+                            </div>
+                        </div>
+                        <div class="case-body">
+                            <p><strong>触发事件：</strong>国产替代+缺芯潮双重催化</p>
+                            <p><strong>关键数据：</strong>国产化率从2019年15%提升至2021年30%；设备厂商订单爆发</p>
+                            <p><strong>核心教训：</strong>国产替代是重要alpha，政策+技术突破+供需缺口</p>
+                            <p><strong>龙头股涨幅：</strong>北方华创(+300%)、中微公司(+400%)、兆易创新(+250%)</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 案例总结 -->
+            <section class="cases-summary">
+                <h2 class="section-title">C点把握规律总结</h2>
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <h4>📊 渗透率是核心指标</h4>
+                        <p>C点通常出现在渗透率5-15%区间，此时产品已验证，市场接受度提升</p>
+                        <ul>
+                            <li>移动互联网：10%渗透率</li>
+                            <li>新能源车：5%渗透率</li>
+                            <li>TWS耳机：15%渗透率</li>
+                        </ul>
+                    </div>
+                    <div class="summary-card">
+                        <h4>💰 估值消化是关键</h4>
+                        <p>A点拔估值后需要时间消化，等待PE回落至合理区间（20-40x）</p>
+                        <ul>
+                            <li>A点：PE 60-100x（拔估值）</li>
+                            <li>B-C：杀估值，业绩释放</li>
+                            <li>C点：PE 20-40x（重仓时机）</li>
+                        </ul>
+                    </div>
+                    <div class="summary-card">
+                        <h4>🎯 四阶段选股逻辑</h4>
+                        <p>根据发展阶段选择受益环节</p>
+                        <ul>
+                            <li>第一阶段：巨头、平台</li>
+                            <li>第二阶段：基础设施、硬件</li>
+                            <li>第三阶段：产业链、供应链</li>
+                            <li>第四阶段：供需缺口环节</li>
+                        </ul>
+                    </div>
+                    <div class="summary-card">
+                        <h4>⚠️ D点识别</h4>
+                        <p>出现以下信号需警惕D点风险</p>
+                        <ul>
+                            <li>PE透支3年+</li>
+                            <li>产能过剩预期</li>
+                            <li>渗透率超40%</li>
+                            <li>估值远高于历史均值</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <!-- 历史回测页面 -->
+        <div class="page" id="page-backtest">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">历史案例<span class="highlight">量化回测</span></h1>
+                    <p class="hero-subtitle">验证N字型×四阶段×C点重仓策略有效性</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value" id="backtest-total-cases">6</div>
+                            <div class="stat-label">历史案例</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="backtest-avg-return">-</div>
+                            <div class="stat-label">平均年化收益</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value" id="backtest-win-rate">-</div>
+                            <div class="stat-label">胜率</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 策略汇总 -->
+            <section class="backtest-summary">
+                <h2 class="section-title">策略整体表现</h2>
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <h3>平均年化收益率</h3>
+                        <div class="summary-value" id="summary-annual-return">-</div>
+                        <div class="summary-desc">所有案例平均</div>
+                    </div>
+                    <div class="summary-card">
+                        <h3>平均最大回撤</h3>
+                        <div class="summary-value" id="summary-max-drawdown">-</div>
+                        <div class="summary-desc">风险控制指标</div>
+                    </div>
+                    <div class="summary-card">
+                        <h3>平均夏普比率</h3>
+                        <div class="summary-value" id="summary-sharpe">-</div>
+                        <div class="summary-desc">风险调整后收益</div>
+                    </div>
+                    <div class="summary-card">
+                        <h3>策略胜率</h3>
+                        <div class="summary-value" id="summary-win-rate">-</div>
+                        <div class="summary-desc">盈利案例占比</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 案例列表 -->
+            <section class="backtest-cases">
+                <h2 class="section-title">历史案例详情</h2>
+                <div class="cases-grid" id="backtest-cases-list">
+                    <div class="case-card loading">加载中...</div>
+                </div>
+            </section>
+
+            <!-- 案例详情弹窗 -->
+            <div id="case-detail-modal" class="modal" style="display: none;">
+                <div class="modal-content large">
+                    <div class="modal-header">
+                        <h3 id="case-modal-title">案例详情</h3>
+                        <button class="modal-close" onclick="closeCaseModal()">&times;</button>
+                    </div>
+                    <div class="modal-body" id="case-modal-body">
+                        <!-- 动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 信号监控Dashboard页面 -->
+        <div class="page" id="page-signals">
+            <section class="hero-section">
+                <div class="hero-content">
+                    <h1 class="hero-title">赛道<span class="highlight">信号监控</span></h1>
+                    <p class="hero-subtitle">实时监控渗透率、舆情、资金流向三大信号</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <div class="stat-value" id="signals-total">20</div>
+                            <div class="stat-label">监控赛道</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value success" id="signals-long-buy">-</div>
+                            <div class="stat-label">长期买入</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value warning" id="signals-short-trade">-</div>
+                            <div class="stat-label">短线博弈</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value danger" id="signals-avoid">-</div>
+                            <div class="stat-label">长期回避</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 重点关注赛道 -->
+            <section class="attention-sectors">
+                <h2 class="section-title">重点关注赛道</h2>
+                <div class="attention-grid" id="attention-sectors">
+                    <div class="attention-card loading">加载中...</div>
+                </div>
+            </section>
+
+            <!-- 所有赛道信号列表 -->
+            <section class="all-signals">
+                <h2 class="section-title">所有赛道信号</h2>
+
+                <!-- 筛选控件 -->
+                <div class="signals-filter-bar">
+                    <div class="filter-group">
+                        <label>长期信号:</label>
+                        <select id="filter-long-term">
+                            <option value="">全部</option>
+                            <option value="强烈买入">强烈买入</option>
+                            <option value="买入">买入</option>
+                            <option value="持有">持有</option>
+                            <option value="观望">观望</option>
+                            <option value="回避">回避</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>短线信号:</label>
+                        <select id="filter-short-term">
+                            <option value="">全部</option>
+                            <option value="买入">买入</option>
+                            <option value="卖出">卖出</option>
+                            <option value="观望">观望</option>
+                            <option value="博弈买入">博弈买入</option>
+                            <option value="高风险博弈">高风险博弈</option>
+                        </select>
+                    </div>
+                    <div class="filter-group">
+                        <label>赛道名称:</label>
+                        <input type="text" id="filter-name" placeholder="搜索赛道...">
+                    </div>
+                    <button class="filter-reset" onclick="resetSignalFilters()">重置筛选</button>
+                </div>
+
+                <div class="signals-table-container">
+                    <table class="signals-table sortable" id="signals-table">
+                        <thead>
+                            <tr>
+                                <th data-sort="name">赛道 <span class="sort-indicator"></span></th>
+                                <th data-sort="current_stage">当前阶段 <span class="sort-indicator"></span></th>
+                                <th data-sort="long_term_signal">长期信号 <span class="sort-indicator"></span></th>
+                                <th data-sort="short_term_signal">短线信号 <span class="sort-indicator"></span></th>
+                                <th data-sort="penetration">渗透率 <span class="sort-indicator"></span></th>
+                                <th data-sort="sentiment">舆情 <span class="sort-indicator"></span></th>
+                                <th data-sort="capital">资金 <span class="sort-indicator"></span></th>
+                                <th>策略建议</th>
+                            </tr>
+                        </thead>
+                        <tbody id="signals-table-body">
+                            <tr><td colspan="8" class="loading">加载中...</td></tr>
+                        </tbody>
+                    </table>
+                    <div class="table-footer">
+                        <span id="signals-count">共 0 条记录</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 信号详情弹窗 -->
+            <div id="signal-detail-modal" class="modal" style="display: none;">
+                <div class="modal-content large">
+                    <div class="modal-header">
+                        <h3 id="signal-modal-title">信号详情</h3>
+                        <button class="modal-close" onclick="closeSignalModal()">&times;</button>
+                    </div>
+                    <div class="modal-body" id="signal-modal-body">
+                        <!-- 动态加载 -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 阶段赛道详情弹窗 (全局) -->
+    <div id="stage-sectors-modal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modal-title">阶段赛道详情</h3>
+                <button class="modal-close" onclick="closeStageModal()">&times;</button>
+            </div>
+            <div class="modal-body" id="modal-body">
+                <!-- 动态加载 -->
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/tech.js') }}?v=3"></script>
+</body>
+</html>

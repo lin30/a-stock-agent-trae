@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>赛道深度分析 - A股智能投资顾问</title>
+    <link href="/static/css/bootstrap.min.css" rel="stylesheet">
+    <script src="/static/js/echarts.min.js"></script>
+</head>
+<body class="bg-light">
+    <nav class="navbar navbar-dark bg-dark mb-4">
+        <div class="container">
+            <a class="navbar-brand" href="/">🤖 A股智能投资顾问</a>
+            <div class="d-flex">
+                <a class="nav-link text-white" href="/">决策看板</a>
+                <a class="nav-link text-white" href="/backtest_lab">策略实验室</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container" id="content-area" style="display:none;">
+        <div class="d-flex justify-content-between align-items-center mb-3">
+            <div>
+                <h2 id="sector-name" class="mb-0"></h2>
+                <span id="sector-stage" class="badge bg-primary me-1"></span>
+                <span id="sector-mode" class="badge bg-warning text-dark me-1"></span>
+                <span id="sector-pos" class="badge bg-info text-dark"></span>
+            </div>
+            <a href="/" class="btn btn-outline-secondary">返回看板</a>
+        </div>
+
+        <div class="row mb-4">
+            <!-- 左侧：深度逻辑 -->
+            <div class="col-md-5">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-white">🧠 核心投资逻辑</div>
+                    <div class="card-body">
+                        <h6>🚀 核心催化剂</h6>
+                        <ul id="catalysts-list" class="mb-4"></ul>
+                        
+                        <h6>⚠️ 风险因素</h6>
+                        <ul id="risks-list" class="text-danger"></ul>
+                        
+                        <div class="alert alert-light border mt-3">
+                            <strong>操作建议：</strong> <span id="sector-action"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 右侧：狙击矩阵 -->
+            <div class="col-md-7">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-header bg-white">🎯 龙头狙击矩阵 (综合评分 vs 技术面)</div>
+                    <div class="card-body">
+                        <div id="scatter-chart" style="height: 300px;"></div>
+                        <div class="text-center small text-muted">
+                            X轴: 综合评分 (0-100) &nbsp; Y轴: 技术面 RSI (0-100) <br>
+                            <span class="text-success fw-bold">绿色区域 = 评分高 + 技术面超卖 (黄金买点)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 股票列表 -->
+        <div class="card shadow-sm">
+            <div class="card-header bg-white">📋 个股详情</div>
+            <div class="card-body p-0">
+                <table class="table table-hover align-middle mb-0">
+                    <thead class="table-light">
+                        <tr id="table-header">
+                            <!-- 动态生成 -->
+                        </tr>
+                    </thead>
+                    <tbody id="stock-table"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    
+    <div id="loading" class="text-center py-5">
+        <div class="spinner-border text-primary" role="status"></div>
+        <p>正在加载赛道深度数据...</p>
+    </div>
+
+    <script>
+        const urlParams = new URLSearchParams(window.location.search);
+        // 支持 /sector_detail/Name 路径或 ?name=Name 参数
+        let sectorName = urlParams.get('name');
+        if (!sectorName) {
+            const pathParts = window.location.pathname.split('/');
+            if (pathParts.length > 2) {
+                sectorName = decodeURIComponent(pathParts[2]);
+            }
+        }
+
+        function renderPage(sector) {
+            document.getElementById('loading').style.display = 'none';
+            document.getElementById('content-area').style.display = 'block';
+            
+            // 头部
+            document.getElementById('sector-name').innerText = sector.name;
+            document.getElementById('sector-stage').innerText = sector.stage;
+            document.getElementById('sector-pos').innerText = "N:" + sector.n_pos;
+            
+            const modeBadge = document.getElementById('sector-mode');
+            if (sector.eval_mode === 'narrative') {
+                modeBadge.innerText = "模式: 0-1 叙事 (PS)";
+                modeBadge.className = "badge bg-danger text-white me-1";
+            } else {
+                modeBadge.innerText = "模式: 1-100 业绩 (PEG)";
+                modeBadge.className = "badge bg-primary text-white me-1";
+            }
+            
+            // 逻辑
+            const catList = document.getElementById('catalysts-list');
+            catList.innerHTML = '';
+            const cats = sector.catalysts && sector.catalysts.length > 0 ? sector.catalysts : ['暂无特定催化剂数据'];
+            cats.forEach(c => {
+                catList.innerHTML += `<li>${c}</li>`;
+            });
+            
+            const riskList = document.getElementById('risks-list');
+            riskList.innerHTML = '';
+            const risks = sector.risk_factors && sector.risk_factors.length > 0 ? sector.risk_factors : ['暂无特定风险数据'];
+            risks.forEach(r => {
+                riskList.innerHTML += `<li>${r}</li>`;
+            });
+            
+            document.getElementById('sector-action').innerText = sector.action;
+
+            // 表头动态化
+            const thead = document.getElementById('table-header');
+            if (sector.eval_mode === 'narrative') {
+                thead.innerHTML = `
+                    <th>代码</th>
+                    <th>名称</th>
+                    <th>现价</th>
+                    <th>综合评分</th>
+                    <th>PS (市销率)</th>
+                    <th>营收增速</th>
+                    <th>换手率(热度)</th>
+                    <th>技术信号</th>
+                    <th>操作</th>
+                `;
+            } else {
+                thead.innerHTML = `
+                    <th>代码</th>
+                    <th>名称</th>
+                    <th>现价</th>
+                    <th>综合评分</th>
+                    <th>PEG</th>
+                    <th>净利增速</th>
+                    <th>ROE(质量)</th>
+                    <th>技术信号</th>
+                    <th>操作</th>
+                `;
+            }
+
+            // 股票列表
+            const tbody = document.getElementById('stock-table');
+            tbody.innerHTML = '';
+            sector.stocks.forEach(s => {
+                let scoreClass = s.score >= 80 ? 'text-danger fw-bold' : '';
+                
+                // 格式化指标颜色
+                let valColor = '';
+                if (sector.eval_mode === 'narrative') {
+                    if (s.valuation_value < 10) valColor = 'text-success fw-bold';
+                } else {
+                    if (s.valuation_value > 0 && s.valuation_value < 1) valColor = 'text-success fw-bold';
+                }
+                
+                let growthColor = '';
+                if (s.growth_value > 30) growthColor = 'text-danger fw-bold';
+
+                let extraColor = '';
+                if (sector.eval_mode === 'narrative') {
+                    if (s.extra_value > 10) extraColor = 'text-danger fw-bold'; // 高换手
+                } else {
+                    if (s.extra_value > 15) extraColor = 'text-success fw-bold'; // 高ROE
+                }
+
+                tbody.innerHTML += `
+                    <tr>
+                        <td>${s.code}</td>
+                        <td>${s.name}</td>
+                        <td>${s.price}</td>
+                        <td class="${scoreClass}">${s.score}</td>
+                        <td class="${valColor}">${s.valuation_value}</td>
+                        <td class="${growthColor}">${s.growth_value}%</td>
+                        <td class="${extraColor}">${s.extra_value}%</td>
+                        <td>${s.signal_text}</td>
+                        <td>
+                            <a href="/backtest_lab?symbol=${s.code}" class="btn btn-sm btn-outline-primary">回测</a>
+                        </td>
+                    </tr>
+                `;
+            });
+            
+            initChart(sector.stocks);
+        }
+        
+        function initChart(stocks) {
+            const chartDom = document.getElementById('scatter-chart');
+            const myChart = echarts.init(chartDom);
+            
+            // X轴: Score (越右越好)
+            // Y轴: RSI (越下越超卖 -> 越好)
+            const data = stocks.map(s => [s.score, s.rsi, s.name]);
+            
+            const option = {
+                grid: { top: 30, right: 30, bottom: 30, left: 50 },
+                xAxis: { name: '评分', min: 0, max: 100, splitLine: { show: false } },
+                yAxis: { name: 'RSI', min: 0, max: 100, splitLine: { show: false } },
+                series: [{
+                    type: 'scatter',
+                    data: data,
+                    symbolSize: 25,
+                    label: { show: true, formatter: function(p){return p.data[2]}, position: 'top', fontWeight: 'bold' },
+                    itemStyle: {
+                        color: function(p) {
+                            // 黄金区高亮
+                            if (p.data[0] >= 60 && p.data[1] <= 40) return '#28a745';
+                            return '#0d6efd';
+                        },
+                        shadowBlur: 5,
+                        shadowColor: 'rgba(0,0,0,0.3)'
+                    },
+                    markArea: {
+                        silent: true,
+                        itemStyle: { color: 'rgba(40, 167, 69, 0.1)' },
+                        data: [
+                             // Score > 60 且 RSI < 40
+                             [{ xAxis: 60, yAxis: 0 }, { xAxis: 100, yAxis: 40 }]
+                        ]
+                    }
+                }]
+            };
+            myChart.setOption(option);
+            window.onresize = function() { myChart.resize(); };
+        }
+
+        // 加载数据
+        fetch('/api/scanner/swing')
+            .then(r => r.json())
+            .then(data => {
+                const sector = data.sectors.find(s => s.name === sectorName);
+                if (sector) {
+                    renderPage(sector);
+                } else {
+                    document.getElementById('loading').innerHTML = `
+                        <div class="alert alert-warning">
+                            未找到赛道 "${sectorName}" 的数据。<br>
+                            <a href="/" class="btn btn-sm btn-primary mt-2">返回看板</a>
+                        </div>
+                    `;
+                }
+            });
+    </script>
+</body>
+</html>
